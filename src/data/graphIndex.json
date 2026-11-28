@@ -1,31 +1,117 @@
 {
-  "generatedAt": "2026-11-27T09:58:27.660Z",
+  "generatedAt": "2026-11-28T15:11:20.631Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
     "avatar_url": "https://avatars.githubusercontent.com/u/52265978?u=7b58f3ab40ddbb39d63a847bcd4d609c0277601d&v=4",
-    "bio": "Postgraduate student in multiplatform applications",
+    "bio": "Postgraduate student in Applied AI Engineering\r\n",
     "location": "Campinas-SP, Brazil",
     "blog": "apenasgabs.dev",
     "html_url": "https://github.com/ApenasGabs",
-    "public_repos": 238,
+    "public_repos": 195,
     "followers": 112,
     "following": 72
   },
   "stats": {
-    "totalNodes": 223,
-    "repoNodes": 165,
-    "techNodes": 47,
+    "totalNodes": 186,
+    "repoNodes": 135,
+    "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 746
+    "totalEdges": 638
   },
   "nodes": [
+    {
+      "id": "repo:hand-gesture-lab",
+      "degree": 9,
+      "type": "repo",
+      "label": "hand-gesture-lab",
+      "description": "Laboratório Web de controle por gestos das mãos via webcam de baixa resolução (1.3 MP / 480p) com Google MediaPipe Tasks Vision",
+      "url": "https://github.com/ApenasGabs/hand-gesture-lab",
+      "homepage": "https://hand-gesture-lab.pages.dev",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-28T01:00:24Z",
+      "primaryLanguage": "TypeScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:TypeScript",
+      "degree": 49,
+      "type": "tech",
+      "subtype": "language",
+      "label": "TypeScript",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "tech:JavaScript",
+      "degree": 78,
+      "type": "tech",
+      "subtype": "language",
+      "label": "JavaScript",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "tech:React",
+      "degree": 45,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "React",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "tech:Vite",
+      "degree": 33,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Vite",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "tech:Tailwind CSS",
+      "degree": 23,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Tailwind CSS",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "tech:Node.js",
+      "degree": 67,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Node.js",
+      "color": "#4ade80"
+    },
+    {
+      "id": "tech:Playwright",
+      "degree": 14,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Playwright",
+      "color": "#34d399"
+    },
+    {
+      "id": "tech:Vitest",
+      "degree": 14,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Vitest",
+      "color": "#facc15"
+    },
+    {
+      "id": "concept:SDK & Design System",
+      "degree": 21,
+      "type": "concept",
+      "label": "SDK & Design System",
+      "color": "#fbbf24"
+    },
     {
       "id": "repo:racha-ai",
       "degree": 8,
       "type": "repo",
       "label": "racha-ai",
-      "description": "App web mobile-first de divisão colaborativa de conta em tempo real, desenhado para funcionar em qualquer bar ou restaurante com privacidade total e custo zero",
+      "description": "App web mobile-first de divisão colaborativa de conta em tempo real, desenhado para funcionar em qualquer bar ou restaurante com privacidade total e custo zero ",
       "url": "https://github.com/ApenasGabs/racha-ai",
       "homepage": "",
       "stars": 0,
@@ -36,48 +122,8 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "tech:TypeScript",
-      "degree": 59,
-      "type": "tech",
-      "subtype": "language",
-      "label": "TypeScript",
-      "color": "#38bdf8"
-    },
-    {
-      "id": "tech:React",
-      "degree": 55,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "React",
-      "color": "#38bdf8"
-    },
-    {
-      "id": "tech:Vite",
-      "degree": 35,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Vite",
-      "color": "#a78bfa"
-    },
-    {
-      "id": "tech:Tailwind CSS",
-      "degree": 25,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Tailwind CSS",
-      "color": "#2dd4bf"
-    },
-    {
-      "id": "tech:Vitest",
-      "degree": 15,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Vitest",
-      "color": "#facc15"
-    },
-    {
       "id": "concept:Automação & Bots",
-      "degree": 28,
+      "degree": 24,
       "type": "concept",
       "label": "Automação & Bots",
       "color": "#f97316"
@@ -91,7 +137,7 @@
     },
     {
       "id": "concept:PWA & Mobile",
-      "degree": 11,
+      "degree": 10,
       "type": "concept",
       "label": "PWA & Mobile",
       "color": "#f472b6"
@@ -112,24 +158,8 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "tech:JavaScript",
-      "degree": 91,
-      "type": "tech",
-      "subtype": "language",
-      "label": "JavaScript",
-      "color": "#fbbf24"
-    },
-    {
-      "id": "tech:Node.js",
-      "degree": 78,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Node.js",
-      "color": "#4ade80"
-    },
-    {
       "id": "tech:Express",
-      "degree": 27,
+      "degree": 25,
       "type": "tech",
       "subtype": "framework",
       "label": "Express",
@@ -137,7 +167,7 @@
     },
     {
       "id": "tech:SQLite",
-      "degree": 6,
+      "degree": 4,
       "type": "tech",
       "subtype": "framework",
       "label": "SQLite",
@@ -145,7 +175,7 @@
     },
     {
       "id": "tech:Docker",
-      "degree": 16,
+      "degree": 14,
       "type": "tech",
       "subtype": "framework",
       "label": "Docker",
@@ -153,7 +183,7 @@
     },
     {
       "id": "concept:Jogos & Mídia",
-      "degree": 6,
+      "degree": 5,
       "type": "concept",
       "label": "Jogos & Mídia",
       "color": "#a78bfa"
@@ -189,16 +219,8 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "tech:Playwright",
-      "degree": 14,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Playwright",
-      "color": "#34d399"
-    },
-    {
       "id": "concept:Crawler & Scraping",
-      "degree": 15,
+      "degree": 14,
       "type": "concept",
       "label": "Crawler & Scraping",
       "color": "#fb923c"
@@ -208,7 +230,7 @@
       "degree": 6,
       "type": "repo",
       "label": "kraken-cleanroom",
-      "description": "Clean room application analyzer: explores a target app (UI, network, public docs) and produces an evidence-backed functional spec & business-rules report — no code copying.",
+      "description": "Clean room application analyzer: explores a target app (UI, network, public docs) and produces an evidence-backed functional spec & business-rules report — no c",
       "url": "https://github.com/ApenasGabs/kraken-cleanroom",
       "homepage": "",
       "stars": 0,
@@ -220,7 +242,7 @@
     },
     {
       "id": "concept:Agentes IA & LLM",
-      "degree": 5,
+      "degree": 4,
       "type": "concept",
       "label": "Agentes IA & LLM",
       "color": "#c084fc"
@@ -230,7 +252,7 @@
       "degree": 11,
       "type": "repo",
       "label": "KrakenBridge-Web",
-      "description": "<img src=\"frontend/public/icon-512x512.png\" width=\"180\" height=\"180\" alt=\"KrakenBridge Logo\" /",
+      "description": "🌉 Multi-Agent Autonomous AI Bridge & Web IDE",
       "url": "https://github.com/ApenasGabs/KrakenBridge-Web",
       "homepage": "",
       "stars": 0,
@@ -257,7 +279,7 @@
     },
     {
       "id": "concept:Observabilidade & SRE",
-      "degree": 9,
+      "degree": 8,
       "type": "concept",
       "label": "Observabilidade & SRE",
       "color": "#f43f5e"
@@ -267,7 +289,7 @@
       "degree": 15,
       "type": "repo",
       "label": "meuestoque",
-      "description": "",
+      "description": "Um aplicativo híbrido que une Lista de Compras, Controle de Estoque e Histórico Financeiro focado no consumo doméstico. Projetado para resolver a fricção de ent",
       "url": "https://github.com/ApenasGabs/meuestoque",
       "homepage": "https://meuestoque.apenasgabs.dev",
       "stars": 0,
@@ -287,7 +309,7 @@
     },
     {
       "id": "tech:Supabase",
-      "degree": 5,
+      "degree": 4,
       "type": "tech",
       "subtype": "framework",
       "label": "Supabase",
@@ -313,7 +335,7 @@
       "degree": 10,
       "type": "repo",
       "label": "agent-standards",
-      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and GitHub Actions.",
+      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
       "url": "https://github.com/ApenasGabs/agent-standards",
       "homepage": "",
       "stars": 0,
@@ -325,7 +347,7 @@
     },
     {
       "id": "tech:Next.js",
-      "degree": 10,
+      "degree": 7,
       "type": "tech",
       "subtype": "framework",
       "label": "Next.js",
@@ -348,7 +370,7 @@
     },
     {
       "id": "concept:Vagas & Carreira",
-      "degree": 6,
+      "degree": 4,
       "type": "concept",
       "label": "Vagas & Carreira",
       "color": "#60a5fa"
@@ -367,36 +389,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": true,
       "color": "#f8fafc"
-    },
-    {
-      "id": "concept:SDK & Design System",
-      "degree": 23,
-      "type": "concept",
-      "label": "SDK & Design System",
-      "color": "#fbbf24"
-    },
-    {
-      "id": "repo:status-hub",
-      "degree": 12,
-      "type": "repo",
-      "label": "status-hub",
-      "description": "Observabilidade unificada: status page pública anonimizada (Uptime Kuma), health checks, logs centralizados e agente SRE diário no Paperclip",
-      "url": "https://github.com/ApenasGabs/status-hub",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-04T11:08:29Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": true,
-      "color": "#f8fafc"
-    },
-    {
-      "id": "tech:Shell",
-      "degree": 1,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Shell",
-      "color": "#94a3b8"
     },
     {
       "id": "repo:querocomprar",
@@ -445,29 +437,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:spotify-beatsaber-sync",
-      "degree": 7,
-      "type": "repo",
-      "label": "spotify-beatsaber-sync",
-      "description": "Likes do Spotify → mapas de Beat Saber (LazyMapper) → BSManager",
-      "url": "https://github.com/ApenasGabs/spotify-beatsaber-sync",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-10-25T21:17:50Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:HTML",
-      "degree": 43,
-      "type": "tech",
-      "subtype": "language",
-      "label": "HTML",
-      "color": "#f43f5e"
-    },
-    {
       "id": "repo:kraken-mobile",
       "degree": 8,
       "type": "repo",
@@ -484,7 +453,7 @@
     },
     {
       "id": "tech:Kotlin",
-      "degree": 3,
+      "degree": 2,
       "type": "tech",
       "subtype": "language",
       "label": "Kotlin",
@@ -583,15 +552,23 @@
     },
     {
       "id": "tech:CSS",
-      "degree": 42,
+      "degree": 35,
       "type": "tech",
       "subtype": "language",
       "label": "CSS",
       "color": "#a78bfa"
     },
     {
+      "id": "tech:HTML",
+      "degree": 30,
+      "type": "tech",
+      "subtype": "language",
+      "label": "HTML",
+      "color": "#f43f5e"
+    },
+    {
       "id": "tech:C#",
-      "degree": 5,
+      "degree": 4,
       "type": "tech",
       "subtype": "language",
       "label": "C#",
@@ -602,7 +579,7 @@
       "degree": 5,
       "type": "repo",
       "label": "Projeto-carro-espiao",
-      "description": "Projeto carro espião feito pelo aluno Gabriel Rodrigues do curso Técnico em Eletroeletrônica do Colégio Técnico de Campinas, apresentado no Cotuca de Portas Abe",
+      "description": "COLÉGIO TÉCNICO DE CAMPINAS",
       "url": "https://github.com/ApenasGabs/Projeto-carro-espiao",
       "homepage": "",
       "stars": 0,
@@ -629,7 +606,7 @@
     },
     {
       "id": "tech:Makefile",
-      "degree": 4,
+      "degree": 3,
       "type": "tech",
       "subtype": "language",
       "label": "Makefile",
@@ -637,7 +614,7 @@
     },
     {
       "id": "tech:C",
-      "degree": 7,
+      "degree": 5,
       "type": "tech",
       "subtype": "language",
       "label": "C",
@@ -668,7 +645,7 @@
     },
     {
       "id": "tech:C++",
-      "degree": 8,
+      "degree": 7,
       "type": "tech",
       "subtype": "language",
       "label": "C++",
@@ -688,29 +665,6 @@
       "primaryLanguage": "C++",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:integrees",
-      "degree": 4,
-      "type": "repo",
-      "label": "integrees",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/integrees",
-      "homepage": "https://integrees.vercel.app",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-08-21T22:37:53Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:Nix",
-      "degree": 9,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Nix",
-      "color": "#7e7eff"
     },
     {
       "id": "repo:Documently",
@@ -775,21 +729,6 @@
       "color": "#2dd4bf"
     },
     {
-      "id": "repo:guia-ti",
-      "degree": 12,
-      "type": "repo",
-      "label": "guia-ti",
-      "description": "🚀 Apenas Template - React + TypeScript + Vite + Tailwind CSS + daisyUI",
-      "url": "https://github.com/ApenasGabs/guia-ti",
-      "homepage": "https://notion-tesst.vercel.app",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-05-13T23:39:30Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": true,
-      "color": "#f8fafc"
-    },
-    {
       "id": "repo:devpedia",
       "degree": 8,
       "type": "repo",
@@ -824,7 +763,7 @@
       "degree": 5,
       "type": "repo",
       "label": "Gabot",
-      "description": "Bot de WhatsApp que utiliza a biblioteca Venom-Bot para buscar e enviar informações sobre repositórios do GitHub.",
+      "description": "GaBot - GitHub WhatsApp Bot",
       "url": "https://github.com/ApenasGabs/Gabot",
       "homepage": "",
       "stars": 0,
@@ -854,7 +793,7 @@
       "degree": 13,
       "type": "repo",
       "label": "ApenasGabs",
-      "description": "<img align=\"center\" alt=\"GIF\" src=\"https://becode.com.br/wp-content/uploads/2016/10/Por-que-usar-JavaScript.gif\" width=\"400\"/",
+      "description": "- &nbsp; Me chamo Gabriel Rodrigues mas pode me chamar de Gabs;",
       "url": "https://github.com/ApenasGabs/ApenasGabs",
       "homepage": "https://apenas-gabs.apenasgabs.vercel.app",
       "stars": 1,
@@ -944,7 +883,7 @@
       "degree": 7,
       "type": "repo",
       "label": "querocasa",
-      "description": "🚧 Em construção 🚧",
+      "description": "por hora voce consegue apenas usar as rotas api/ping e api/results , em breve terei mais novidades",
       "url": "https://github.com/ApenasGabs/querocasa",
       "homepage": "https://querocasa.apenasgabs.dev",
       "stars": 1,
@@ -955,26 +894,11 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:v0-react-app-with-modal",
-      "degree": 7,
-      "type": "repo",
-      "label": "v0-react-app-with-modal",
-      "description": "Automatically synced with your v0.dev deployments",
-      "url": "https://github.com/ApenasGabs/v0-react-app-with-modal",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2025-05-22T15:03:58Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:livepix-react-sdk",
       "degree": 10,
       "type": "repo",
       "label": "livepix-react-sdk",
-      "description": "",
+      "description": "O LivePix React SDK integra a API LivePix v2 em aplicações React e Node.js. Ele é dividido em duas camadas:",
       "url": "https://github.com/ApenasGabs/livepix-react-sdk",
       "homepage": "https://contribua.apenasgabs.dev/",
       "stars": 0,
@@ -989,7 +913,7 @@
       "degree": 8,
       "type": "repo",
       "label": "todoist-sync-bot",
-      "description": "",
+      "description": "Crie tarefas automaticamente no Todoist a partir de issues abertas em repositórios GitHub – simples, rápido e gratuito. Ideal para quem quer integrar planejamen",
       "url": "https://github.com/ApenasGabs/todoist-sync-bot",
       "homepage": "https://todoist-sync-bot.apenasgabs.dev",
       "stars": 0,
@@ -1015,26 +939,11 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:social-proof-client",
-      "degree": 5,
-      "type": "repo",
-      "label": "social-proof-client",
-      "description": "Getting Started with Create React App",
-      "url": "https://github.com/ApenasGabs/social-proof-client",
-      "homepage": "https://social-proof-client.vercel.app",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2025-04-22T11:21:57Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:design-system",
       "degree": 10,
       "type": "repo",
       "label": "design-system",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/design-system",
       "homepage": "https://ds.apenasgabs.dev",
       "stars": 1,
@@ -1057,28 +966,13 @@
       "degree": 8,
       "type": "repo",
       "label": "poc",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/poc",
       "homepage": "",
       "stars": 0,
       "forks": 0,
       "updatedAt": "2025-04-16T16:59:29Z",
       "primaryLanguage": "CSS",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:tooltip0",
-      "degree": 4,
-      "type": "repo",
-      "label": "tooltip0",
-      "description": "Created with CodeSandbox",
-      "url": "https://github.com/ApenasGabs/tooltip0",
-      "homepage": "https://codesandbox.io/p/github/ApenasGabs/tooltip0",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2025-04-15T20:48:30Z",
-      "primaryLanguage": "JavaScript",
       "flagship": false,
       "color": "#cbd5e1"
     },
@@ -1125,7 +1019,7 @@
       "degree": 5,
       "type": "repo",
       "label": "Steam-Market-Scraper",
-      "description": "O Steam Market Scraper é uma ferramenta de web scraping que extrai dados de histórico de preços de itens do Steam Community Market. Ele utiliza o Puppeteer para automatizar a coleta de dados diretamente da página de listagem de itens, como caixas, skins e outros itens negociáveis.",
+      "description": "O Steam Market Scraper é uma ferramenta de web scraping que extrai dados de histórico de preços de itens do Steam Community Market. Ele utiliza o Puppeteer para",
       "url": "https://github.com/ApenasGabs/Steam-Market-Scraper",
       "homepage": "",
       "stars": 0,
@@ -1155,7 +1049,7 @@
       "degree": 10,
       "type": "repo",
       "label": "a-electron",
-      "description": "",
+      "description": "🎯 Based on the official template-react-ts, project structure will be familiar to you",
       "url": "https://github.com/ApenasGabs/a-electron",
       "homepage": "",
       "stars": 0,
@@ -1170,7 +1064,7 @@
       "degree": 7,
       "type": "repo",
       "label": "bereal-toolkit",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/bereal-toolkit",
       "homepage": "https://bereal-toolkit.vercel.app",
       "stars": 0,
@@ -1241,21 +1135,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:react-test",
-      "degree": 5,
-      "type": "repo",
-      "label": "react-test",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/react-test",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2024-05-28T01:30:11Z",
-      "primaryLanguage": "JavaScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:fastify-hello-world",
       "degree": 2,
       "type": "repo",
@@ -1271,26 +1150,11 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:queremos-o-guiabolso-devolta",
-      "degree": 8,
-      "type": "repo",
-      "label": "queremos-o-guiabolso-devolta",
-      "description": "This is a Next.js project bootstrapped with create-next-app.",
-      "url": "https://github.com/ApenasGabs/queremos-o-guiabolso-devolta",
-      "homepage": "https://queremos-o-guiabolso-devolta.vercel.app",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2024-05-15T04:48:17Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:econow",
       "degree": 8,
       "type": "repo",
       "label": "econow",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/econow",
       "homepage": "https://econow.vercel.app",
       "stars": 0,
@@ -1305,7 +1169,7 @@
       "degree": 8,
       "type": "repo",
       "label": "github-action-studies",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/github-action-studies",
       "homepage": "",
       "stars": 0,
@@ -1320,7 +1184,7 @@
       "degree": 8,
       "type": "repo",
       "label": "github-action-studies-mirror",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/github-action-studies-mirror",
       "homepage": "https://github-action-studies-mirror.vercel.app",
       "stars": 0,
@@ -1335,7 +1199,7 @@
       "degree": 8,
       "type": "repo",
       "label": "personal-blog",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/personal-blog",
       "homepage": "https://apenasblog.vercel.app",
       "stars": 0,
@@ -1373,7 +1237,7 @@
       "degree": 8,
       "type": "repo",
       "label": "cross-origin-isolation-test",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/cross-origin-isolation-test",
       "homepage": "https://cross-origin-isolation-test.vercel.app",
       "stars": 0,
@@ -1388,7 +1252,7 @@
       "degree": 8,
       "type": "repo",
       "label": "FarmAPI-client",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "url": "https://github.com/ApenasGabs/FarmAPI-client",
       "homepage": "",
       "stars": 0,
@@ -1497,6 +1361,14 @@
       "color": "#94a3b8"
     },
     {
+      "id": "tech:Nix",
+      "degree": 7,
+      "type": "tech",
+      "subtype": "language",
+      "label": "Nix",
+      "color": "#7e7eff"
+    },
+    {
       "id": "repo:hello-world-cobol",
       "degree": 2,
       "type": "repo",
@@ -1587,76 +1459,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:INTRO-CS4",
-      "degree": 1,
-      "type": "repo",
-      "label": "INTRO-CS4",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/INTRO-CS4",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2024-01-21T13:41:04Z",
-      "primaryLanguage": "Portugol",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:Portugol",
-      "degree": 1,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Portugol",
-      "color": "#f8bd00"
-    },
-    {
-      "id": "repo:1st-flutter-app",
-      "degree": 8,
-      "type": "repo",
-      "label": "1st-flutter-app",
-      "description": "This project is a starting point for a Flutter application.",
-      "url": "https://github.com/ApenasGabs/1st-flutter-app",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2023-12-03T00:14:03Z",
-      "primaryLanguage": "C++",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:CMake",
-      "degree": 1,
-      "type": "tech",
-      "subtype": "language",
-      "label": "CMake",
-      "color": "#DA3434"
-    },
-    {
-      "id": "tech:Dart",
-      "degree": 1,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Dart",
-      "color": "#00B4AB"
-    },
-    {
-      "id": "tech:Swift",
-      "degree": 1,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Swift",
-      "color": "#F05138"
-    },
-    {
-      "id": "tech:Objective-C",
-      "degree": 1,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Objective-C",
-      "color": "#438eff"
-    },
-    {
       "id": "repo:dio-project",
       "degree": 1,
       "type": "repo",
@@ -1676,7 +1478,7 @@
       "degree": 4,
       "type": "repo",
       "label": "BinarySearchTree",
-      "description": "<img src=\"./.github/app.gif\" alt=\"Binarysearchtree\" /",
+      "description": "🚧 Binarysearchtree 🚀 Under construction... 🚧",
       "url": "https://github.com/ApenasGabs/BinarySearchTree",
       "homepage": "",
       "stars": 0,
@@ -1807,21 +1609,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:WPFMediaPlayer",
-      "degree": 1,
-      "type": "repo",
-      "label": "WPFMediaPlayer",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/WPFMediaPlayer",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2023-07-13T01:01:23Z",
-      "primaryLanguage": "C#",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:wpf-test",
       "degree": 1,
       "type": "repo",
@@ -1871,21 +1658,6 @@
       "forks": 0,
       "updatedAt": "2023-03-25T03:50:12Z",
       "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:instaCrawler",
-      "degree": 1,
-      "type": "repo",
-      "label": "instaCrawler",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/instaCrawler",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2022-12-26T03:20:25Z",
-      "primaryLanguage": "JavaScript",
       "flagship": false,
       "color": "#cbd5e1"
     },
@@ -1995,21 +1767,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:Trabalho-C",
-      "degree": 3,
-      "type": "repo",
-      "label": "Trabalho-C",
-      "description": "Trabalho estrutura de Dados: TADs (AV1 30%)",
-      "url": "https://github.com/ApenasGabs/Trabalho-C",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2022-04-22T15:02:11Z",
-      "primaryLanguage": "C",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:exercicios-estrutura-de-dados",
       "degree": 4,
       "type": "repo",
@@ -2085,21 +1842,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:pokeDocs",
-      "degree": 4,
-      "type": "repo",
-      "label": "pokeDocs",
-      "description": "- O desafio a seguir é o dia-a-dia que qualquer desenvolvedor irá enfrentar no time da OnlineApp;",
-      "url": "https://github.com/ApenasGabs/pokeDocs",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2022-02-01T10:29:36Z",
-      "primaryLanguage": "HTML",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:TypesScript-studies",
       "degree": 2,
       "type": "repo",
@@ -2119,7 +1861,7 @@
       "degree": 4,
       "type": "repo",
       "label": "1st-nest-project",
-      "description": "<a href=\"http://nestjs.com/\" target=\"blank\"<img src=\"https://nestjs.com/img/logo_text.svg\" width=\"320\" alt=\"Nest Logo\" /</a",
+      "description": "[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456",
       "url": "https://github.com/ApenasGabs/1st-nest-project",
       "homepage": "",
       "stars": 0,
@@ -2134,7 +1876,7 @@
       "degree": 3,
       "type": "repo",
       "label": "Form-Automatico",
-      "description": "<h1 align=\"center\"Form Automatico</h1",
+      "description": "Funcionalidades &xa0; | &xa0;",
       "url": "https://github.com/ApenasGabs/Form-Automatico",
       "homepage": "",
       "stars": 0,
@@ -2149,7 +1891,7 @@
       "degree": 3,
       "type": "repo",
       "label": "API-API",
-      "description": "<h1 align=\"center\"API API</h1",
+      "description": "🚧 Api Node Express 🚀 Em construção... 🚧",
       "url": "https://github.com/ApenasGabs/API-API",
       "homepage": "",
       "stars": 0,
@@ -2190,26 +1932,11 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:Seconde-API",
-      "degree": 2,
-      "type": "repo",
-      "label": "Seconde-API",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/Seconde-API",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-10-13T10:49:25Z",
-      "primaryLanguage": null,
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:web.scraping.to.buy.cheaper",
       "degree": 5,
       "type": "repo",
       "label": "web.scraping.to.buy.cheaper",
-      "description": "estou tentando fazer um script que eu possa monitorar o preço de algo, ainda nao esta pronto mas logo logo estará",
+      "description": "web.scraping.to.buy.cheaper",
       "url": "https://github.com/ApenasGabs/web.scraping.to.buy.cheaper",
       "homepage": "",
       "stars": 0,
@@ -2250,66 +1977,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:NLW5-React",
-      "degree": 1,
-      "type": "repo",
-      "label": "NLW5-React",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/NLW5-React",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-10-05T17:48:22Z",
-      "primaryLanguage": null,
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:teste",
-      "degree": 1,
-      "type": "repo",
-      "label": "teste",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/teste",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-10-05T17:47:33Z",
-      "primaryLanguage": "JavaScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:gittatus",
-      "degree": 1,
-      "type": "repo",
-      "label": "gittatus",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/gittatus",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-10-05T17:43:36Z",
-      "primaryLanguage": "HTML",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:minhaagenda",
-      "degree": 1,
-      "type": "repo",
-      "label": "minhaagenda",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/minhaagenda",
-      "homepage": "https://agenda-nu.vercel.app",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-10-05T17:31:33Z",
-      "primaryLanguage": "HTML",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:vercelAPITEst",
       "degree": 3,
       "type": "repo",
@@ -2321,21 +1988,6 @@
       "forks": 0,
       "updatedAt": "2021-10-01T00:13:59Z",
       "primaryLanguage": "JavaScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:Origamid",
-      "degree": 2,
-      "type": "repo",
-      "label": "Origamid",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/Origamid",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-09-09T21:18:31Z",
-      "primaryLanguage": "HTML",
       "flagship": false,
       "color": "#cbd5e1"
     },
@@ -2374,7 +2026,7 @@
       "degree": 3,
       "type": "repo",
       "label": "Kenoby-WebScraping",
-      "description": "<img src=\"./.github/app.gif\" alt=\"Kenoby WebScraping\" /",
+      "description": "🚧 Kenoby WebScraping 🚀 Em construção... 🚧",
       "url": "https://github.com/ApenasGabs/Kenoby-WebScraping",
       "homepage": "https://kenoby-web-scraping.vercel.app",
       "stars": 0,
@@ -2430,21 +2082,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:Convite",
-      "degree": 2,
-      "type": "repo",
-      "label": "Convite",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/Convite",
-      "homepage": "https://convite.apenasgabs.vercel.app",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-05-10T17:41:11Z",
-      "primaryLanguage": "HTML",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:URI",
       "degree": 2,
       "type": "repo",
@@ -2456,21 +2093,6 @@
       "forks": 0,
       "updatedAt": "2021-05-04T17:56:41Z",
       "primaryLanguage": "JavaScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:NLW5-Node",
-      "degree": 5,
-      "type": "repo",
-      "label": "NLW5-Node",
-      "description": "Projeto criado durante a Next Level Week pela Rocketseat§",
-      "url": "https://github.com/ApenasGabs/NLW5-Node",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-05-03T11:52:23Z",
-      "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
     },
@@ -2524,7 +2146,7 @@
       "degree": 3,
       "type": "repo",
       "label": "email-institucional",
-      "description": "<h1 align=\"center\"Email Intucional</h1",
+      "description": "🚧 Email Estacio 🚀 Em construção... 🚧",
       "url": "https://github.com/ApenasGabs/email-institucional",
       "homepage": "https://email-instucional.vercel.app",
       "stars": 0,
@@ -2533,29 +2155,6 @@
       "primaryLanguage": "CSS",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:outros",
-      "degree": 1,
-      "type": "repo",
-      "label": "outros",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/outros",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-03-12T01:51:09Z",
-      "primaryLanguage": "Roff",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:Roff",
-      "degree": 2,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Roff",
-      "color": "#ecdebe"
     },
     {
       "id": "repo:Struct-Studies",
@@ -2592,7 +2191,7 @@
       "degree": 5,
       "type": "repo",
       "label": "node-classes",
-      "description": "<img src=\"./.github/app.gif\" alt=\"BackEnd\" /",
+      "description": "🚧 BackEnd 🚀 Em construção... 🚧",
       "url": "https://github.com/ApenasGabs/node-classes",
       "homepage": "",
       "stars": 0,
@@ -2607,7 +2206,7 @@
       "degree": 5,
       "type": "repo",
       "label": "mentoria",
-      "description": "<img src=\"./.github/app.gif\" alt=\"Mentoria\" /",
+      "description": "🚧 Mentoria 🚀 Em construção... 🚧",
       "url": "https://github.com/ApenasGabs/mentoria",
       "homepage": "https://soe-cotuca-unicamp.vercel.app/",
       "stars": 0,
@@ -2663,21 +2262,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:devmedia",
-      "degree": 1,
-      "type": "repo",
-      "label": "devmedia",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/devmedia",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-02-18T02:10:47Z",
-      "primaryLanguage": "JavaScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:Maratona-discovery",
       "degree": 3,
       "type": "repo",
@@ -2708,21 +2292,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "repo:mais-rapido-que-ir-cagar",
-      "degree": 1,
-      "type": "repo",
-      "label": "mais-rapido-que-ir-cagar",
-      "description": "site feito mais rapido que ir cagar",
-      "url": "https://github.com/ApenasGabs/mais-rapido-que-ir-cagar",
-      "homepage": "https://deploy-mais-rapido-que-ir-cagar.apenasgabs.vercel.app",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-01-26T19:25:14Z",
-      "primaryLanguage": "HTML",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
       "id": "repo:maju-lovers",
       "degree": 5,
       "type": "repo",
@@ -2734,51 +2303,6 @@
       "forks": 0,
       "updatedAt": "2021-01-26T00:18:02Z",
       "primaryLanguage": "JavaScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:test_js",
-      "degree": 1,
-      "type": "repo",
-      "label": "test_js",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/test_js",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2021-01-12T14:01:51Z",
-      "primaryLanguage": "JavaScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:meu-app",
-      "degree": 4,
-      "type": "repo",
-      "label": "meu-app",
-      "description": "Getting Started with Create React App",
-      "url": "https://github.com/ApenasGabs/meu-app",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2020-12-03T13:34:56Z",
-      "primaryLanguage": "HTML",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:DwAv2-Gabriel-Rodrigues",
-      "degree": 3,
-      "type": "repo",
-      "label": "DwAv2-Gabriel-Rodrigues",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/DwAv2-Gabriel-Rodrigues",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2020-11-27T01:09:32Z",
-      "primaryLanguage": "HTML",
       "flagship": false,
       "color": "#cbd5e1"
     },
@@ -2834,36 +2358,6 @@
       "subtype": "language",
       "label": "SCSS",
       "color": "#ec4899"
-    },
-    {
-      "id": "repo:Next-Level-Week-2",
-      "degree": 4,
-      "type": "repo",
-      "label": "Next-Level-Week-2",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/Next-Level-Week-2",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2020-10-24T01:20:39Z",
-      "primaryLanguage": "CSS",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:NLW3",
-      "degree": 5,
-      "type": "repo",
-      "label": "NLW3",
-      "description": "",
-      "url": "https://github.com/ApenasGabs/NLW3",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2020-10-24T01:19:19Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
     },
     {
       "id": "repo:Aulas-JS-Rocketseat",
@@ -2950,6 +2444,60 @@
     }
   ],
   "edges": [
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:TypeScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:JavaScript",
+      "weight": 0.75,
+      "kind": "language"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:React",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:Vite",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:Tailwind CSS",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:Node.js",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:Playwright",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "tech:Vitest",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:hand-gesture-lab",
+      "target": "concept:SDK & Design System",
+      "weight": 0.7,
+      "kind": "concept"
+    },
     {
       "source": "repo:racha-ai",
       "target": "tech:TypeScript",
@@ -3545,78 +3093,6 @@
       "kind": "concept"
     },
     {
-      "source": "repo:status-hub",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "tech:Shell",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "tech:Vitest",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "tech:Supabase",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "tech:Docker",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "concept:Agentes IA & LLM",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "concept:Crawler & Scraping",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "concept:Automação & Bots",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "concept:Vagas & Carreira",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "concept:SDK & Design System",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:status-hub",
-      "target": "concept:Observabilidade & SRE",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
       "source": "repo:querocomprar",
       "target": "tech:TypeScript",
       "weight": 1,
@@ -3763,48 +3239,6 @@
     {
       "source": "repo:G_aBot",
       "target": "concept:Observabilidade & SRE",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:spotify-beatsaber-sync",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:spotify-beatsaber-sync",
-      "target": "tech:HTML",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:spotify-beatsaber-sync",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:spotify-beatsaber-sync",
-      "target": "tech:SQLite",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:spotify-beatsaber-sync",
-      "target": "tech:Docker",
-      "weight": 0.85,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:spotify-beatsaber-sync",
-      "target": "concept:Automação & Bots",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:spotify-beatsaber-sync",
-      "target": "concept:Jogos & Mídia",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -4217,30 +3651,6 @@
       "kind": "concept"
     },
     {
-      "source": "repo:integrees",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:integrees",
-      "target": "tech:Nix",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:integrees",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:integrees",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
       "source": "repo:Documently",
       "target": "tech:Python",
       "weight": 1,
@@ -4262,12 +3672,6 @@
       "source": "repo:portfolio",
       "target": "tech:TypeScript",
       "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:portfolio",
-      "target": "tech:HTML",
-      "weight": 0.75,
       "kind": "language"
     },
     {
@@ -4297,6 +3701,12 @@
     {
       "source": "repo:portfolio",
       "target": "tech:Tailwind CSS",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:portfolio",
+      "target": "tech:Three.js",
       "weight": 0.9,
       "kind": "tech"
     },
@@ -4369,78 +3779,6 @@
     {
       "source": "repo:portfolio",
       "target": "concept:Jogos & Mídia",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:Next.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:Vite",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:Tailwind CSS",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:Playwright",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "tech:Vitest",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "concept:Automação & Bots",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "concept:Vagas & Carreira",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:guia-ti",
-      "target": "concept:SDK & Design System",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -4901,48 +4239,6 @@
       "kind": "tech"
     },
     {
-      "source": "repo:v0-react-app-with-modal",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:v0-react-app-with-modal",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:v0-react-app-with-modal",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:v0-react-app-with-modal",
-      "target": "tech:Next.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:v0-react-app-with-modal",
-      "target": "tech:Vite",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:v0-react-app-with-modal",
-      "target": "tech:Tailwind CSS",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:v0-react-app-with-modal",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
       "source": "repo:livepix-react-sdk",
       "target": "tech:TypeScript",
       "weight": 1,
@@ -5099,36 +4395,6 @@
       "kind": "tech"
     },
     {
-      "source": "repo:social-proof-client",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:social-proof-client",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:social-proof-client",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:social-proof-client",
-      "target": "tech:Vite",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:social-proof-client",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
       "source": "repo:design-system",
       "target": "tech:TypeScript",
       "weight": 1,
@@ -5235,30 +4501,6 @@
       "target": "concept:SDK & Design System",
       "weight": 0.7,
       "kind": "concept"
-    },
-    {
-      "source": "repo:tooltip0",
-      "target": "tech:JavaScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:tooltip0",
-      "target": "tech:TypeScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:tooltip0",
-      "target": "tech:HTML",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:tooltip0",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
     },
     {
       "source": "repo:ingles-0800",
@@ -5621,36 +4863,6 @@
       "kind": "concept"
     },
     {
-      "source": "repo:react-test",
-      "target": "tech:JavaScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:react-test",
-      "target": "tech:CSS",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:react-test",
-      "target": "tech:HTML",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:react-test",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:react-test",
-      "target": "tech:Three.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
       "source": "repo:fastify-hello-world",
       "target": "tech:JavaScript",
       "weight": 1,
@@ -5661,54 +4873,6 @@
       "target": "tech:Node.js",
       "weight": 0.9,
       "kind": "tech"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "tech:CSS",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "tech:Next.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "tech:Tailwind CSS",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:queremos-o-guiabolso-devolta",
-      "target": "concept:SDK & Design System",
-      "weight": 0.7,
-      "kind": "concept"
     },
     {
       "source": "repo:econow",
@@ -6125,60 +5289,6 @@
       "kind": "language"
     },
     {
-      "source": "repo:INTRO-CS4",
-      "target": "tech:Portugol",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "tech:C++",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "tech:CMake",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "tech:Dart",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "tech:Swift",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "tech:C",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "tech:Kotlin",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "tech:Objective-C",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:1st-flutter-app",
-      "target": "concept:PWA & Mobile",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
       "source": "repo:dio-project",
       "target": "tech:TypeScript",
       "weight": 1,
@@ -6347,12 +5457,6 @@
       "kind": "tech"
     },
     {
-      "source": "repo:WPFMediaPlayer",
-      "target": "tech:C#",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
       "source": "repo:wpf-test",
       "target": "tech:C#",
       "weight": 1,
@@ -6405,12 +5509,6 @@
       "target": "tech:Node.js",
       "weight": 0.9,
       "kind": "tech"
-    },
-    {
-      "source": "repo:instaCrawler",
-      "target": "tech:JavaScript",
-      "weight": 1,
-      "kind": "language"
     },
     {
       "source": "repo:Pokedex",
@@ -6509,24 +5607,6 @@
       "kind": "language"
     },
     {
-      "source": "repo:Trabalho-C",
-      "target": "tech:C",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:Trabalho-C",
-      "target": "tech:Makefile",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:Trabalho-C",
-      "target": "tech:Nix",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
       "source": "repo:exercicios-estrutura-de-dados",
       "target": "tech:C",
       "weight": 1,
@@ -6603,30 +5683,6 @@
       "target": "tech:Next.js",
       "weight": 0.6,
       "kind": "tech"
-    },
-    {
-      "source": "repo:pokeDocs",
-      "target": "tech:HTML",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:pokeDocs",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:pokeDocs",
-      "target": "tech:Node.js",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:pokeDocs",
-      "target": "concept:Automação & Bots",
-      "weight": 0.7,
-      "kind": "concept"
     },
     {
       "source": "repo:TypesScript-studies",
@@ -6731,18 +5787,6 @@
       "kind": "tech"
     },
     {
-      "source": "repo:Seconde-API",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:Seconde-API",
-      "target": "tech:Express",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
       "source": "repo:web.scraping.to.buy.cheaper",
       "target": "tech:JavaScript",
       "weight": 1,
@@ -6785,30 +5829,6 @@
       "kind": "language"
     },
     {
-      "source": "repo:NLW5-React",
-      "target": "tech:React",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:teste",
-      "target": "tech:JavaScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:gittatus",
-      "target": "tech:HTML",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:minhaagenda",
-      "target": "tech:HTML",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
       "source": "repo:vercelAPITEst",
       "target": "tech:JavaScript",
       "weight": 1,
@@ -6825,18 +5845,6 @@
       "target": "tech:Express",
       "weight": 0.9,
       "kind": "tech"
-    },
-    {
-      "source": "repo:Origamid",
-      "target": "tech:HTML",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:Origamid",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
     },
     {
       "source": "repo:IPTV-Alexa",
@@ -6911,18 +5919,6 @@
       "kind": "language"
     },
     {
-      "source": "repo:Convite",
-      "target": "tech:HTML",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:Convite",
-      "target": "tech:CSS",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
       "source": "repo:URI",
       "target": "tech:JavaScript",
       "weight": 1,
@@ -6933,36 +5929,6 @@
       "target": "tech:Python",
       "weight": 0.75,
       "kind": "language"
-    },
-    {
-      "source": "repo:NLW5-Node",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:NLW5-Node",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:NLW5-Node",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:NLW5-Node",
-      "target": "tech:Express",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:NLW5-Node",
-      "target": "tech:SQLite",
-      "weight": 0.9,
-      "kind": "tech"
     },
     {
       "source": "repo:afrodev-team2",
@@ -7022,12 +5988,6 @@
       "source": "repo:email-institucional",
       "target": "tech:HTML",
       "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:outros",
-      "target": "tech:Roff",
-      "weight": 1,
       "kind": "language"
     },
     {
@@ -7157,12 +6117,6 @@
       "kind": "language"
     },
     {
-      "source": "repo:devmedia",
-      "target": "tech:JavaScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
       "source": "repo:Maratona-discovery",
       "target": "tech:CSS",
       "weight": 1,
@@ -7190,12 +6144,6 @@
       "source": "repo:HowTo",
       "target": "tech:CSS",
       "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:mais-rapido-que-ir-cagar",
-      "target": "tech:HTML",
-      "weight": 1,
       "kind": "language"
     },
     {
@@ -7227,54 +6175,6 @@
       "target": "tech:Express",
       "weight": 0.9,
       "kind": "tech"
-    },
-    {
-      "source": "repo:test_js",
-      "target": "tech:JavaScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:meu-app",
-      "target": "tech:HTML",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:meu-app",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:meu-app",
-      "target": "tech:CSS",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:meu-app",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:DwAv2-Gabriel-Rodrigues",
-      "target": "tech:HTML",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:DwAv2-Gabriel-Rodrigues",
-      "target": "tech:Roff",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:DwAv2-Gabriel-Rodrigues",
-      "target": "tech:CSS",
-      "weight": 0.75,
-      "kind": "language"
     },
     {
       "source": "repo:DW_Ativ2_16",
@@ -7331,60 +6231,6 @@
       "kind": "tech"
     },
     {
-      "source": "repo:Next-Level-Week-2",
-      "target": "tech:CSS",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:Next-Level-Week-2",
-      "target": "tech:TypeScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:Next-Level-Week-2",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:Next-Level-Week-2",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:NLW3",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:NLW3",
-      "target": "tech:CSS",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:NLW3",
-      "target": "tech:HTML",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:NLW3",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:NLW3",
-      "target": "tech:Node.js",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
       "source": "repo:Aulas-JS-Rocketseat",
       "target": "tech:HTML",
       "weight": 1,
@@ -7429,10 +6275,43 @@
   ],
   "repos": [
     {
+      "id": 1475036565,
+      "nodeId": "repo:hand-gesture-lab",
+      "name": "hand-gesture-lab",
+      "description": "Laboratório Web de controle por gestos das mãos via webcam de baixa resolução (1.3 MP / 480p) com Google MediaPipe Tasks Vision",
+      "html_url": "https://github.com/ApenasGabs/hand-gesture-lab",
+      "homepage": "https://hand-gesture-lab.pages.dev",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "techs": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Playwright",
+        "Vitest"
+      ],
+      "concepts": [
+        "SDK & Design System"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": false,
+      "updated_at": "2026-11-28T01:00:24Z"
+    },
+    {
       "id": 1467897313,
       "nodeId": "repo:racha-ai",
       "name": "racha-ai",
-      "description": "App web mobile-first de divisão colaborativa de conta em tempo real, desenhado para funcionar em qualquer bar ou restaurante com privacidade total e custo zero",
+      "description": "App web mobile-first de divisão colaborativa de conta em tempo real, desenhado para funcionar em qualquer bar ou restaurante com privacidade total e custo zero ",
       "html_url": "https://github.com/ApenasGabs/racha-ai",
       "homepage": null,
       "language": "TypeScript",
@@ -7556,7 +6435,7 @@
       "id": 1446367095,
       "nodeId": "repo:kraken-cleanroom",
       "name": "kraken-cleanroom",
-      "description": "Clean room application analyzer: explores a target app (UI, network, public docs) and produces an evidence-backed functional spec & business-rules report — no code copying.",
+      "description": "Clean room application analyzer: explores a target app (UI, network, public docs) and produces an evidence-backed functional spec & business-rules report — no c",
       "html_url": "https://github.com/ApenasGabs/kraken-cleanroom",
       "homepage": null,
       "language": "TypeScript",
@@ -7584,7 +6463,7 @@
       "id": 1409414284,
       "nodeId": "repo:KrakenBridge-Web",
       "name": "KrakenBridge-Web",
-      "description": "<img src=\"frontend/public/icon-512x512.png\" width=\"180\" height=\"180\" alt=\"KrakenBridge Logo\" /",
+      "description": "🌉 Multi-Agent Autonomous AI Bridge & Web IDE",
       "html_url": "https://github.com/ApenasGabs/KrakenBridge-Web",
       "homepage": null,
       "language": "TypeScript",
@@ -7622,7 +6501,7 @@
       "id": 1213911449,
       "nodeId": "repo:meuestoque",
       "name": "meuestoque",
-      "description": null,
+      "description": "Um aplicativo híbrido que une Lista de Compras, Controle de Estoque e Histórico Financeiro focado no consumo doméstico. Projetado para resolver a fricção de ent",
       "html_url": "https://github.com/ApenasGabs/meuestoque",
       "homepage": "https://meuestoque.apenasgabs.dev",
       "language": "TypeScript",
@@ -7663,7 +6542,7 @@
       "id": 1446881486,
       "nodeId": "repo:agent-standards",
       "name": "agent-standards",
-      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and GitHub Actions.",
+      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
       "html_url": "https://github.com/ApenasGabs/agent-standards",
       "homepage": null,
       "language": "JavaScript",
@@ -7772,40 +6651,6 @@
       "updated_at": "2026-11-04T20:16:45Z"
     },
     {
-      "id": 1438613210,
-      "nodeId": "repo:status-hub",
-      "name": "status-hub",
-      "description": "Observabilidade unificada: status page pública anonimizada (Uptime Kuma), health checks, logs centralizados e agente SRE diário no Paperclip",
-      "html_url": "https://github.com/ApenasGabs/status-hub",
-      "homepage": null,
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "Shell"
-      ],
-      "techs": [
-        "TypeScript",
-        "Shell",
-        "Node.js",
-        "Vitest",
-        "Supabase",
-        "Docker"
-      ],
-      "concepts": [
-        "Agentes IA & LLM",
-        "Crawler & Scraping",
-        "Automação & Bots",
-        "Vagas & Carreira",
-        "SDK & Design System",
-        "Observabilidade & SRE"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": true,
-      "updated_at": "2026-11-04T11:08:29Z"
-    },
-    {
       "id": 1438280757,
       "nodeId": "repo:querocomprar",
       "name": "querocomprar",
@@ -7875,36 +6720,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2026-10-31T03:00:44Z"
-    },
-    {
-      "id": 1428919879,
-      "nodeId": "repo:spotify-beatsaber-sync",
-      "name": "spotify-beatsaber-sync",
-      "description": "Likes do Spotify → mapas de Beat Saber (LazyMapper) → BSManager",
-      "html_url": "https://github.com/ApenasGabs/spotify-beatsaber-sync",
-      "homepage": null,
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "HTML",
-        "Dockerfile"
-      ],
-      "techs": [
-        "TypeScript",
-        "HTML",
-        "Node.js",
-        "SQLite",
-        "Docker"
-      ],
-      "concepts": [
-        "Automação & Bots",
-        "Jogos & Mídia"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2026-10-25T21:17:50Z"
     },
     {
       "id": 1422490885,
@@ -8100,7 +6915,7 @@
       "id": 286502176,
       "nodeId": "repo:Projeto-carro-espiao",
       "name": "Projeto-carro-espiao",
-      "description": "Projeto carro espião feito pelo aluno Gabriel Rodrigues do curso Técnico em Eletroeletrônica do Colégio Técnico de Campinas, apresentado no Cotuca de Portas Abe",
+      "description": "COLÉGIO TÉCNICO DE CAMPINAS",
       "html_url": "https://github.com/ApenasGabs/Projeto-carro-espiao",
       "homepage": null,
       "language": "Python",
@@ -8211,33 +7026,6 @@
       "updated_at": "2026-08-28T19:50:52Z"
     },
     {
-      "id": 691263671,
-      "nodeId": "repo:integrees",
-      "name": "integrees",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/integrees",
-      "homepage": "https://integrees.vercel.app",
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "HTML",
-        "CSS",
-        "Nix"
-      ],
-      "techs": [
-        "TypeScript",
-        "Nix",
-        "React",
-        "Node.js"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2026-08-21T22:37:53Z"
-    },
-    {
       "id": 1172670524,
       "nodeId": "repo:Documently",
       "name": "Documently",
@@ -8272,18 +7060,18 @@
       "language": "TypeScript",
       "languages": [
         "TypeScript",
-        "HTML",
         "JavaScript",
+        "HTML",
         "CSS"
       ],
       "techs": [
         "TypeScript",
-        "HTML",
         "JavaScript",
         "React",
         "Next.js",
         "Vite",
         "Tailwind CSS",
+        "Three.js",
         "Node.js",
         "Express",
         "NestJS",
@@ -8304,41 +7092,6 @@
       "fork": false,
       "flagship": true,
       "updated_at": "2026-05-14T00:56:02Z"
-    },
-    {
-      "id": 711338544,
-      "nodeId": "repo:guia-ti",
-      "name": "guia-ti",
-      "description": "🚀 Apenas Template - React + TypeScript + Vite + Tailwind CSS + daisyUI",
-      "html_url": "https://github.com/ApenasGabs/guia-ti",
-      "homepage": "https://notion-tesst.vercel.app",
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "CSS",
-        "JavaScript"
-      ],
-      "techs": [
-        "TypeScript",
-        "JavaScript",
-        "React",
-        "Next.js",
-        "Vite",
-        "Tailwind CSS",
-        "Node.js",
-        "Playwright",
-        "Vitest"
-      ],
-      "concepts": [
-        "Automação & Bots",
-        "Vagas & Carreira",
-        "SDK & Design System"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": true,
-      "updated_at": "2026-05-13T23:39:30Z"
     },
     {
       "id": 776092925,
@@ -8405,7 +7158,7 @@
       "id": 362214012,
       "nodeId": "repo:Gabot",
       "name": "Gabot",
-      "description": "Bot de WhatsApp que utiliza a biblioteca Venom-Bot para buscar e enviar informações sobre repositórios do GitHub.",
+      "description": "GaBot - GitHub WhatsApp Bot",
       "html_url": "https://github.com/ApenasGabs/Gabot",
       "homepage": null,
       "language": "JavaScript",
@@ -8457,7 +7210,7 @@
       "id": 332802487,
       "nodeId": "repo:ApenasGabs",
       "name": "ApenasGabs",
-      "description": "<img align=\"center\" alt=\"GIF\" src=\"https://becode.com.br/wp-content/uploads/2016/10/Por-que-usar-JavaScript.gif\" width=\"400\"/",
+      "description": "- &nbsp; Me chamo Gabriel Rodrigues mas pode me chamar de Gabs;",
       "html_url": "https://github.com/ApenasGabs/ApenasGabs",
       "homepage": "https://apenas-gabs.apenasgabs.vercel.app",
       "language": "HTML",
@@ -8635,7 +7388,7 @@
       "id": 857125719,
       "nodeId": "repo:querocasa",
       "name": "querocasa",
-      "description": "🚧 Em construção 🚧",
+      "description": "por hora voce consegue apenas usar as rotas api/ping e api/results , em breve terei mais novidades",
       "html_url": "https://github.com/ApenasGabs/querocasa",
       "homepage": "https://querocasa.apenasgabs.dev",
       "language": "TypeScript",
@@ -8662,39 +7415,10 @@
       "updated_at": "2025-06-03T02:23:42Z"
     },
     {
-      "id": 988449235,
-      "nodeId": "repo:v0-react-app-with-modal",
-      "name": "v0-react-app-with-modal",
-      "description": "Automatically synced with your v0.dev deployments",
-      "html_url": "https://github.com/ApenasGabs/v0-react-app-with-modal",
-      "homepage": null,
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "CSS",
-        "JavaScript"
-      ],
-      "techs": [
-        "TypeScript",
-        "JavaScript",
-        "React",
-        "Next.js",
-        "Vite",
-        "Tailwind CSS",
-        "Node.js"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2025-05-22T15:03:58Z"
-    },
-    {
       "id": 819403934,
       "nodeId": "repo:livepix-react-sdk",
       "name": "livepix-react-sdk",
-      "description": null,
+      "description": "O LivePix React SDK integra a API LivePix v2 em aplicações React e Node.js. Ele é dividido em duas camadas:",
       "html_url": "https://github.com/ApenasGabs/livepix-react-sdk",
       "homepage": "https://contribua.apenasgabs.dev/",
       "language": "TypeScript",
@@ -8728,7 +7452,7 @@
       "id": 819388914,
       "nodeId": "repo:todoist-sync-bot",
       "name": "todoist-sync-bot",
-      "description": null,
+      "description": "Crie tarefas automaticamente no Todoist a partir de issues abertas em repositórios GitHub – simples, rápido e gratuito. Ideal para quem quer integrar planejamen",
       "html_url": "https://github.com/ApenasGabs/todoist-sync-bot",
       "homepage": "https://todoist-sync-bot.apenasgabs.dev",
       "language": "TypeScript",
@@ -8787,39 +7511,10 @@
       "updated_at": "2025-04-26T04:01:49Z"
     },
     {
-      "id": 792064435,
-      "nodeId": "repo:social-proof-client",
-      "name": "social-proof-client",
-      "description": "Getting Started with Create React App",
-      "html_url": "https://github.com/ApenasGabs/social-proof-client",
-      "homepage": "https://social-proof-client.vercel.app",
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "HTML",
-        "JavaScript",
-        "CSS",
-        "Shell"
-      ],
-      "techs": [
-        "TypeScript",
-        "JavaScript",
-        "React",
-        "Vite",
-        "Node.js"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2025-04-22T11:21:57Z"
-    },
-    {
       "id": 965612502,
       "nodeId": "repo:design-system",
       "name": "design-system",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/design-system",
       "homepage": "https://ds.apenasgabs.dev",
       "language": "TypeScript",
@@ -8854,7 +7549,7 @@
       "id": 967570753,
       "nodeId": "repo:poc",
       "name": "poc",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/poc",
       "homepage": null,
       "language": "CSS",
@@ -8881,33 +7576,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2025-04-16T16:59:29Z"
-    },
-    {
-      "id": 967040550,
-      "nodeId": "repo:tooltip0",
-      "name": "tooltip0",
-      "description": "Created with CodeSandbox",
-      "html_url": "https://github.com/ApenasGabs/tooltip0",
-      "homepage": "https://codesandbox.io/p/github/ApenasGabs/tooltip0",
-      "language": "JavaScript",
-      "languages": [
-        "JavaScript",
-        "TypeScript",
-        "HTML",
-        "CSS"
-      ],
-      "techs": [
-        "JavaScript",
-        "TypeScript",
-        "HTML",
-        "React"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2025-04-15T20:48:30Z"
     },
     {
       "id": 950298605,
@@ -8961,7 +7629,7 @@
       "id": 936340332,
       "nodeId": "repo:Steam-Market-Scraper",
       "name": "Steam-Market-Scraper",
-      "description": "O Steam Market Scraper é uma ferramenta de web scraping que extrai dados de histórico de preços de itens do Steam Community Market. Ele utiliza o Puppeteer para automatizar a coleta de dados diretamente da página de listagem de itens, como caixas, skins e outros itens negociáveis.",
+      "description": "O Steam Market Scraper é uma ferramenta de web scraping que extrai dados de histórico de preços de itens do Steam Community Market. Ele utiliza o Puppeteer para",
       "html_url": "https://github.com/ApenasGabs/Steam-Market-Scraper",
       "homepage": null,
       "language": "JavaScript",
@@ -9018,7 +7686,7 @@
       "id": 934586462,
       "nodeId": "repo:a-electron",
       "name": "a-electron",
-      "description": null,
+      "description": "🎯 Based on the official template-react-ts, project structure will be familiar to you",
       "html_url": "https://github.com/ApenasGabs/a-electron",
       "homepage": null,
       "language": "TypeScript",
@@ -9052,7 +7720,7 @@
       "id": 930024089,
       "nodeId": "repo:bereal-toolkit",
       "name": "bereal-toolkit",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/bereal-toolkit",
       "homepage": "https://bereal-toolkit.vercel.app",
       "language": "TypeScript",
@@ -9190,33 +7858,6 @@
       "updated_at": "2024-06-01T04:39:09Z"
     },
     {
-      "id": 289097292,
-      "nodeId": "repo:react-test",
-      "name": "react-test",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/react-test",
-      "homepage": null,
-      "language": "JavaScript",
-      "languages": [
-        "JavaScript",
-        "CSS",
-        "HTML"
-      ],
-      "techs": [
-        "JavaScript",
-        "CSS",
-        "HTML",
-        "React",
-        "Three.js"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2024-05-28T01:30:11Z"
-    },
-    {
       "id": 801126352,
       "nodeId": "repo:fastify-hello-world",
       "name": "fastify-hello-world",
@@ -9239,41 +7880,10 @@
       "updated_at": "2024-05-15T16:55:16Z"
     },
     {
-      "id": 686672142,
-      "nodeId": "repo:queremos-o-guiabolso-devolta",
-      "name": "queremos-o-guiabolso-devolta",
-      "description": "This is a Next.js project bootstrapped with create-next-app.",
-      "html_url": "https://github.com/ApenasGabs/queremos-o-guiabolso-devolta",
-      "homepage": "https://queremos-o-guiabolso-devolta.vercel.app",
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "CSS",
-        "JavaScript"
-      ],
-      "techs": [
-        "TypeScript",
-        "CSS",
-        "JavaScript",
-        "React",
-        "Next.js",
-        "Tailwind CSS",
-        "Node.js"
-      ],
-      "concepts": [
-        "SDK & Design System"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2024-05-15T04:48:17Z"
-    },
-    {
       "id": 794668549,
       "nodeId": "repo:econow",
       "name": "econow",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/econow",
       "homepage": "https://econow.vercel.app",
       "language": "TypeScript",
@@ -9305,7 +7915,7 @@
       "id": 792068996,
       "nodeId": "repo:github-action-studies",
       "name": "github-action-studies",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/github-action-studies",
       "homepage": null,
       "language": "CSS",
@@ -9337,7 +7947,7 @@
       "id": 792069062,
       "nodeId": "repo:github-action-studies-mirror",
       "name": "github-action-studies-mirror",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/github-action-studies-mirror",
       "homepage": "https://github-action-studies-mirror.vercel.app",
       "language": "CSS",
@@ -9369,7 +7979,7 @@
       "id": 784167630,
       "nodeId": "repo:personal-blog",
       "name": "personal-blog",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/personal-blog",
       "homepage": "https://apenasblog.vercel.app",
       "language": "TypeScript",
@@ -9425,7 +8035,7 @@
       "id": 784973711,
       "nodeId": "repo:cross-origin-isolation-test",
       "name": "cross-origin-isolation-test",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/cross-origin-isolation-test",
       "homepage": "https://cross-origin-isolation-test.vercel.app",
       "language": "TypeScript",
@@ -9457,7 +8067,7 @@
       "id": 790156363,
       "nodeId": "repo:FarmAPI-client",
       "name": "FarmAPI-client",
-      "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+      "description": "React + TypeScript + Vite",
       "html_url": "https://github.com/ApenasGabs/FarmAPI-client",
       "homepage": null,
       "language": "TypeScript",
@@ -9744,63 +8354,6 @@
       "updated_at": "2024-02-06T18:41:44Z"
     },
     {
-      "id": 746069184,
-      "nodeId": "repo:INTRO-CS4",
-      "name": "INTRO-CS4",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/INTRO-CS4",
-      "homepage": null,
-      "language": "Portugol",
-      "languages": [
-        "Portugol"
-      ],
-      "techs": [
-        "Portugol"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2024-01-21T13:41:04Z"
-    },
-    {
-      "id": 359602394,
-      "nodeId": "repo:1st-flutter-app",
-      "name": "1st-flutter-app",
-      "description": "This project is a starting point for a Flutter application.",
-      "html_url": "https://github.com/ApenasGabs/1st-flutter-app",
-      "homepage": null,
-      "language": "C++",
-      "languages": [
-        "C++",
-        "CMake",
-        "Dart",
-        "HTML",
-        "Swift",
-        "C",
-        "Kotlin",
-        "Objective-C"
-      ],
-      "techs": [
-        "C++",
-        "CMake",
-        "Dart",
-        "Swift",
-        "C",
-        "Kotlin",
-        "Objective-C"
-      ],
-      "concepts": [
-        "PWA & Mobile"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2023-12-03T00:14:03Z"
-    },
-    {
       "id": 723237887,
       "nodeId": "repo:dio-project",
       "name": "dio-project",
@@ -9825,7 +8378,7 @@
       "id": 722758609,
       "nodeId": "repo:BinarySearchTree",
       "name": "BinarySearchTree",
-      "description": "<img src=\"./.github/app.gif\" alt=\"Binarysearchtree\" /",
+      "description": "🚧 Binarysearchtree 🚀 Under construction... 🚧",
       "html_url": "https://github.com/ApenasGabs/BinarySearchTree",
       "homepage": null,
       "language": "TypeScript",
@@ -10038,27 +8591,6 @@
       "updated_at": "2023-07-21T16:46:02Z"
     },
     {
-      "id": 665768519,
-      "nodeId": "repo:WPFMediaPlayer",
-      "name": "WPFMediaPlayer",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/WPFMediaPlayer",
-      "homepage": null,
-      "language": "C#",
-      "languages": [
-        "C#"
-      ],
-      "techs": [
-        "C#"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2023-07-13T01:01:23Z"
-    },
-    {
       "id": 662731141,
       "nodeId": "repo:wpf-test",
       "name": "wpf-test",
@@ -10130,27 +8662,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2023-03-25T03:50:12Z"
-    },
-    {
-      "id": 582177110,
-      "nodeId": "repo:instaCrawler",
-      "name": "instaCrawler",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/instaCrawler",
-      "homepage": null,
-      "language": "JavaScript",
-      "languages": [
-        "JavaScript"
-      ],
-      "techs": [
-        "JavaScript"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2022-12-26T03:20:25Z"
     },
     {
       "id": 559618935,
@@ -10313,31 +8824,6 @@
       "updated_at": "2022-05-12T19:14:18Z"
     },
     {
-      "id": 480569938,
-      "nodeId": "repo:Trabalho-C",
-      "name": "Trabalho-C",
-      "description": "Trabalho estrutura de Dados: TADs (AV1 30%)",
-      "html_url": "https://github.com/ApenasGabs/Trabalho-C",
-      "homepage": null,
-      "language": "C",
-      "languages": [
-        "C",
-        "Makefile",
-        "Nix"
-      ],
-      "techs": [
-        "C",
-        "Makefile",
-        "Nix"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2022-04-22T15:02:11Z"
-    },
-    {
       "id": 479553228,
       "nodeId": "repo:exercicios-estrutura-de-dados",
       "name": "exercicios-estrutura-de-dados",
@@ -10455,33 +8941,6 @@
       "updated_at": "2022-02-19T12:14:18Z"
     },
     {
-      "id": 454342610,
-      "nodeId": "repo:pokeDocs",
-      "name": "pokeDocs",
-      "description": "- O desafio a seguir é o dia-a-dia que qualquer desenvolvedor irá enfrentar no time da OnlineApp;",
-      "html_url": "https://github.com/ApenasGabs/pokeDocs",
-      "homepage": null,
-      "language": "HTML",
-      "languages": [
-        "HTML",
-        "JavaScript",
-        "Dockerfile"
-      ],
-      "techs": [
-        "HTML",
-        "JavaScript",
-        "Node.js"
-      ],
-      "concepts": [
-        "Automação & Bots"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2022-02-01T10:29:36Z"
-    },
-    {
       "id": 431485761,
       "nodeId": "repo:TypesScript-studies",
       "name": "TypesScript-studies",
@@ -10508,7 +8967,7 @@
       "id": 430121924,
       "nodeId": "repo:1st-nest-project",
       "name": "1st-nest-project",
-      "description": "<a href=\"http://nestjs.com/\" target=\"blank\"<img src=\"https://nestjs.com/img/logo_text.svg\" width=\"320\" alt=\"Nest Logo\" /</a",
+      "description": "[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456",
       "html_url": "https://github.com/ApenasGabs/1st-nest-project",
       "homepage": null,
       "language": "TypeScript",
@@ -10533,7 +8992,7 @@
       "id": 385946269,
       "nodeId": "repo:Form-Automatico",
       "name": "Form-Automatico",
-      "description": "<h1 align=\"center\"Form Automatico</h1",
+      "description": "Funcionalidades &xa0; | &xa0;",
       "html_url": "https://github.com/ApenasGabs/Form-Automatico",
       "homepage": null,
       "language": "JavaScript",
@@ -10557,7 +9016,7 @@
       "id": 375521382,
       "nodeId": "repo:API-API",
       "name": "API-API",
-      "description": "<h1 align=\"center\"API API</h1",
+      "description": "🚧 Api Node Express 🚀 Em construção... 🚧",
       "html_url": "https://github.com/ApenasGabs/API-API",
       "homepage": null,
       "language": "JavaScript",
@@ -10622,30 +9081,10 @@
       "updated_at": "2021-10-25T19:34:24Z"
     },
     {
-      "id": 355017735,
-      "nodeId": "repo:Seconde-API",
-      "name": "Seconde-API",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/Seconde-API",
-      "homepage": null,
-      "language": null,
-      "languages": [],
-      "techs": [
-        "Node.js",
-        "Express"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-10-13T10:49:25Z"
-    },
-    {
       "id": 409779006,
       "nodeId": "repo:web.scraping.to.buy.cheaper",
       "name": "web.scraping.to.buy.cheaper",
-      "description": "estou tentando fazer um script que eu possa monitorar o preço de algo, ainda nao esta pronto mas logo logo estará",
+      "description": "web.scraping.to.buy.cheaper",
       "html_url": "https://github.com/ApenasGabs/web.scraping.to.buy.cheaper",
       "homepage": null,
       "language": "JavaScript",
@@ -10710,88 +9149,6 @@
       "updated_at": "2021-10-07T23:36:12Z"
     },
     {
-      "id": 359598916,
-      "nodeId": "repo:NLW5-React",
-      "name": "NLW5-React",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/NLW5-React",
-      "homepage": null,
-      "language": null,
-      "languages": [],
-      "techs": [
-        "React"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-10-05T17:48:22Z"
-    },
-    {
-      "id": 296443675,
-      "nodeId": "repo:teste",
-      "name": "teste",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/teste",
-      "homepage": null,
-      "language": "JavaScript",
-      "languages": [
-        "JavaScript"
-      ],
-      "techs": [
-        "JavaScript"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-10-05T17:47:33Z"
-    },
-    {
-      "id": 366196185,
-      "nodeId": "repo:gittatus",
-      "name": "gittatus",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/gittatus",
-      "homepage": null,
-      "language": "HTML",
-      "languages": [
-        "HTML"
-      ],
-      "techs": [
-        "HTML"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-10-05T17:43:36Z"
-    },
-    {
-      "id": 370445870,
-      "nodeId": "repo:minhaagenda",
-      "name": "minhaagenda",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/minhaagenda",
-      "homepage": "https://agenda-nu.vercel.app",
-      "language": "HTML",
-      "languages": [
-        "HTML"
-      ],
-      "techs": [
-        "HTML"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-10-05T17:31:33Z"
-    },
-    {
       "id": 412268663,
       "nodeId": "repo:vercelAPITEst",
       "name": "vercelAPITEst",
@@ -10813,29 +9170,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2021-10-01T00:13:59Z"
-    },
-    {
-      "id": 373981129,
-      "nodeId": "repo:Origamid",
-      "name": "Origamid",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/Origamid",
-      "homepage": null,
-      "language": "HTML",
-      "languages": [
-        "HTML",
-        "JavaScript"
-      ],
-      "techs": [
-        "HTML",
-        "JavaScript"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-09-09T21:18:31Z"
     },
     {
       "id": 389708651,
@@ -10888,7 +9222,7 @@
       "id": 383923647,
       "nodeId": "repo:Kenoby-WebScraping",
       "name": "Kenoby-WebScraping",
-      "description": "<img src=\"./.github/app.gif\" alt=\"Kenoby WebScraping\" /",
+      "description": "🚧 Kenoby WebScraping 🚀 Em construção... 🚧",
       "html_url": "https://github.com/ApenasGabs/Kenoby-WebScraping",
       "homepage": "https://kenoby-web-scraping.vercel.app",
       "language": "JavaScript",
@@ -10973,29 +9307,6 @@
       "updated_at": "2021-05-28T17:28:25Z"
     },
     {
-      "id": 336300104,
-      "nodeId": "repo:Convite",
-      "name": "Convite",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/Convite",
-      "homepage": "https://convite.apenasgabs.vercel.app",
-      "language": "HTML",
-      "languages": [
-        "HTML",
-        "CSS"
-      ],
-      "techs": [
-        "HTML",
-        "CSS"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-05-10T17:41:11Z"
-    },
-    {
       "id": 350509391,
       "nodeId": "repo:URI",
       "name": "URI",
@@ -11017,32 +9328,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2021-05-04T17:56:41Z"
-    },
-    {
-      "id": 359534575,
-      "nodeId": "repo:NLW5-Node",
-      "name": "NLW5-Node",
-      "description": "Projeto criado durante a Next Level Week pela Rocketseat§",
-      "html_url": "https://github.com/ApenasGabs/NLW5-Node",
-      "homepage": null,
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "JavaScript"
-      ],
-      "techs": [
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "SQLite"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-05-03T11:52:23Z"
     },
     {
       "id": 358947641,
@@ -11116,7 +9401,7 @@
       "id": 341351155,
       "nodeId": "repo:email-institucional",
       "name": "email-institucional",
-      "description": "<h1 align=\"center\"Email Intucional</h1",
+      "description": "🚧 Email Estacio 🚀 Em construção... 🚧",
       "html_url": "https://github.com/ApenasGabs/email-institucional",
       "homepage": "https://email-instucional.vercel.app",
       "language": "CSS",
@@ -11136,27 +9421,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2021-03-19T16:07:22Z"
-    },
-    {
-      "id": 346536146,
-      "nodeId": "repo:outros",
-      "name": "outros",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/outros",
-      "homepage": null,
-      "language": "Roff",
-      "languages": [
-        "Roff"
-      ],
-      "techs": [
-        "Roff"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-03-12T01:51:09Z"
     },
     {
       "id": 345860502,
@@ -11204,7 +9468,7 @@
       "id": 329710698,
       "nodeId": "repo:node-classes",
       "name": "node-classes",
-      "description": "<img src=\"./.github/app.gif\" alt=\"BackEnd\" /",
+      "description": "🚧 BackEnd 🚀 Em construção... 🚧",
       "html_url": "https://github.com/ApenasGabs/node-classes",
       "homepage": null,
       "language": "JavaScript",
@@ -11230,7 +9494,7 @@
       "id": 333979402,
       "nodeId": "repo:mentoria",
       "name": "mentoria",
-      "description": "<img src=\"./.github/app.gif\" alt=\"Mentoria\" /",
+      "description": "🚧 Mentoria 🚀 Em construção... 🚧",
       "html_url": "https://github.com/ApenasGabs/mentoria",
       "homepage": "https://soe-cotuca-unicamp.vercel.app/",
       "language": "HTML",
@@ -11327,27 +9591,6 @@
       "updated_at": "2021-02-22T12:29:43Z"
     },
     {
-      "id": 338055472,
-      "nodeId": "repo:devmedia",
-      "name": "devmedia",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/devmedia",
-      "homepage": null,
-      "language": "JavaScript",
-      "languages": [
-        "JavaScript"
-      ],
-      "techs": [
-        "JavaScript"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-02-18T02:10:47Z"
-    },
-    {
       "id": 330712166,
       "nodeId": "repo:Maratona-discovery",
       "name": "Maratona-discovery",
@@ -11396,27 +9639,6 @@
       "updated_at": "2021-02-05T17:22:10Z"
     },
     {
-      "id": 333185111,
-      "nodeId": "repo:mais-rapido-que-ir-cagar",
-      "name": "mais-rapido-que-ir-cagar",
-      "description": "site feito mais rapido que ir cagar",
-      "html_url": "https://github.com/ApenasGabs/mais-rapido-que-ir-cagar",
-      "homepage": "https://deploy-mais-rapido-que-ir-cagar.apenasgabs.vercel.app",
-      "language": "HTML",
-      "languages": [
-        "HTML"
-      ],
-      "techs": [
-        "HTML"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-01-26T19:25:14Z"
-    },
-    {
       "id": 332918871,
       "nodeId": "repo:maju-lovers",
       "name": "maju-lovers",
@@ -11442,78 +9664,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2021-01-26T00:18:02Z"
-    },
-    {
-      "id": 329003986,
-      "nodeId": "repo:test_js",
-      "name": "test_js",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/test_js",
-      "homepage": null,
-      "language": "JavaScript",
-      "languages": [
-        "JavaScript"
-      ],
-      "techs": [
-        "JavaScript"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2021-01-12T14:01:51Z"
-    },
-    {
-      "id": 318204253,
-      "nodeId": "repo:meu-app",
-      "name": "meu-app",
-      "description": "Getting Started with Create React App",
-      "html_url": "https://github.com/ApenasGabs/meu-app",
-      "homepage": null,
-      "language": "HTML",
-      "languages": [
-        "HTML",
-        "JavaScript",
-        "CSS"
-      ],
-      "techs": [
-        "HTML",
-        "JavaScript",
-        "CSS",
-        "React"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2020-12-03T13:34:56Z"
-    },
-    {
-      "id": 316353504,
-      "nodeId": "repo:DwAv2-Gabriel-Rodrigues",
-      "name": "DwAv2-Gabriel-Rodrigues",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/DwAv2-Gabriel-Rodrigues",
-      "homepage": null,
-      "language": "HTML",
-      "languages": [
-        "HTML",
-        "Roff",
-        "CSS"
-      ],
-      "techs": [
-        "HTML",
-        "Roff",
-        "CSS"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2020-11-27T01:09:32Z"
     },
     {
       "id": 314433039,
@@ -11587,59 +9737,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2020-10-28T16:38:25Z"
-    },
-    {
-      "id": 285066363,
-      "nodeId": "repo:Next-Level-Week-2",
-      "name": "Next-Level-Week-2",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/Next-Level-Week-2",
-      "homepage": null,
-      "language": "CSS",
-      "languages": [
-        "CSS",
-        "TypeScript",
-        "HTML"
-      ],
-      "techs": [
-        "CSS",
-        "TypeScript",
-        "React",
-        "Node.js"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2020-10-24T01:20:39Z"
-    },
-    {
-      "id": 303399690,
-      "nodeId": "repo:NLW3",
-      "name": "NLW3",
-      "description": null,
-      "html_url": "https://github.com/ApenasGabs/NLW3",
-      "homepage": null,
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "CSS",
-        "HTML"
-      ],
-      "techs": [
-        "TypeScript",
-        "CSS",
-        "HTML",
-        "React",
-        "Node.js"
-      ],
-      "concepts": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2020-10-24T01:19:19Z"
     },
     {
       "id": 305857736,
