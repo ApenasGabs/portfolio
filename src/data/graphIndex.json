@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:14:01.938Z",
+  "generatedAt": "2026-11-30T18:35:21.967Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -8,18 +8,150 @@
     "location": "Campinas-SP, Brazil",
     "blog": "apenasgabs.dev",
     "html_url": "https://github.com/ApenasGabs",
-    "public_repos": 195,
-    "followers": 113,
+    "public_repos": 196,
+    "followers": 112,
     "following": 72
   },
   "stats": {
-    "totalNodes": 186,
-    "repoNodes": 135,
+    "totalNodes": 188,
+    "repoNodes": 137,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 638
+    "totalEdges": 654
   },
   "nodes": [
+    {
+      "id": "repo:tool-sommelier",
+      "degree": 10,
+      "type": "repo",
+      "label": "tool-sommelier",
+      "description": "Evaluates dev tools from Reels/GitHub links: deterministic-first health, hype and project-fit scoring, AI only where needed. CLI + async HTTP API (webhook & pol",
+      "url": "https://github.com/ApenasGabs/tool-sommelier",
+      "homepage": "",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-30T11:33:36Z",
+      "primaryLanguage": "TypeScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:TypeScript",
+      "degree": 51,
+      "type": "tech",
+      "subtype": "language",
+      "label": "TypeScript",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "tech:React",
+      "degree": 47,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "React",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "tech:Vite",
+      "degree": 35,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Vite",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "tech:Node.js",
+      "degree": 68,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Node.js",
+      "color": "#4ade80"
+    },
+    {
+      "id": "tech:Express",
+      "degree": 26,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Express",
+      "color": "#94a3b8"
+    },
+    {
+      "id": "tech:Vitest",
+      "degree": 15,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Vitest",
+      "color": "#facc15"
+    },
+    {
+      "id": "tech:SQLite",
+      "degree": 5,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "SQLite",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "tech:Docker",
+      "degree": 15,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Docker",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "concept:Agentes IA & LLM",
+      "degree": 5,
+      "type": "concept",
+      "label": "Agentes IA & LLM",
+      "color": "#c084fc"
+    },
+    {
+      "id": "concept:Automação & Bots",
+      "degree": 25,
+      "type": "concept",
+      "label": "Automação & Bots",
+      "color": "#f97316"
+    },
+    {
+      "id": "repo:links",
+      "degree": 6,
+      "type": "repo",
+      "label": "links",
+      "description": "Linktree / Link-in-bio oficial — links.apenasgabs.dev",
+      "url": "https://github.com/ApenasGabs/links",
+      "homepage": "",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-30T00:32:03Z",
+      "primaryLanguage": "TypeScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:HTML",
+      "degree": 31,
+      "type": "tech",
+      "subtype": "language",
+      "label": "HTML",
+      "color": "#f43f5e"
+    },
+    {
+      "id": "tech:JavaScript",
+      "degree": 79,
+      "type": "tech",
+      "subtype": "language",
+      "label": "JavaScript",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "tech:Tailwind CSS",
+      "degree": 24,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Tailwind CSS",
+      "color": "#2dd4bf"
+    },
     {
       "id": "repo:hand-gesture-lab",
       "degree": 9,
@@ -36,68 +168,12 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "tech:TypeScript",
-      "degree": 49,
-      "type": "tech",
-      "subtype": "language",
-      "label": "TypeScript",
-      "color": "#38bdf8"
-    },
-    {
-      "id": "tech:JavaScript",
-      "degree": 78,
-      "type": "tech",
-      "subtype": "language",
-      "label": "JavaScript",
-      "color": "#fbbf24"
-    },
-    {
-      "id": "tech:React",
-      "degree": 45,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "React",
-      "color": "#38bdf8"
-    },
-    {
-      "id": "tech:Vite",
-      "degree": 33,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Vite",
-      "color": "#a78bfa"
-    },
-    {
-      "id": "tech:Tailwind CSS",
-      "degree": 23,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Tailwind CSS",
-      "color": "#2dd4bf"
-    },
-    {
-      "id": "tech:Node.js",
-      "degree": 67,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Node.js",
-      "color": "#4ade80"
-    },
-    {
       "id": "tech:Playwright",
       "degree": 14,
       "type": "tech",
       "subtype": "framework",
       "label": "Playwright",
       "color": "#34d399"
-    },
-    {
-      "id": "tech:Vitest",
-      "degree": 14,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Vitest",
-      "color": "#facc15"
     },
     {
       "id": "concept:SDK & Design System",
@@ -120,13 +196,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "concept:Automação & Bots",
-      "degree": 24,
-      "type": "concept",
-      "label": "Automação & Bots",
-      "color": "#f97316"
     },
     {
       "id": "concept:Finanças & Preços",
@@ -156,30 +225,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:Express",
-      "degree": 25,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Express",
-      "color": "#94a3b8"
-    },
-    {
-      "id": "tech:SQLite",
-      "degree": 4,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "SQLite",
-      "color": "#60a5fa"
-    },
-    {
-      "id": "tech:Docker",
-      "degree": 14,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Docker",
-      "color": "#0ea5e9"
     },
     {
       "id": "concept:Jogos & Mídia",
@@ -241,13 +286,6 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "concept:Agentes IA & LLM",
-      "degree": 4,
-      "type": "concept",
-      "label": "Agentes IA & LLM",
-      "color": "#c084fc"
-    },
-    {
       "id": "repo:KrakenBridge-Web",
       "degree": 11,
       "type": "repo",
@@ -293,7 +331,7 @@
       "url": "https://github.com/ApenasGabs/meuestoque",
       "homepage": "https://meuestoque.apenasgabs.dev",
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "updatedAt": "2026-11-10T22:26:04Z",
       "primaryLanguage": "TypeScript",
       "flagship": true,
@@ -557,14 +595,6 @@
       "subtype": "language",
       "label": "CSS",
       "color": "#a78bfa"
-    },
-    {
-      "id": "tech:HTML",
-      "degree": 30,
-      "type": "tech",
-      "subtype": "language",
-      "label": "HTML",
-      "color": "#f43f5e"
     },
     {
       "id": "tech:C#",
@@ -2444,6 +2474,102 @@
     }
   ],
   "edges": [
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:TypeScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:React",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:Vite",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:Node.js",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:Express",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:Vitest",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:SQLite",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "tech:Docker",
+      "weight": 0.85,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "concept:Agentes IA & LLM",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:tool-sommelier",
+      "target": "concept:Automação & Bots",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:links",
+      "target": "tech:TypeScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:links",
+      "target": "tech:HTML",
+      "weight": 0.75,
+      "kind": "language"
+    },
+    {
+      "source": "repo:links",
+      "target": "tech:JavaScript",
+      "weight": 0.75,
+      "kind": "language"
+    },
+    {
+      "source": "repo:links",
+      "target": "tech:React",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:links",
+      "target": "tech:Vite",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:links",
+      "target": "tech:Tailwind CSS",
+      "weight": 0.9,
+      "kind": "tech"
+    },
     {
       "source": "repo:hand-gesture-lab",
       "target": "tech:TypeScript",
@@ -6275,6 +6401,67 @@
   ],
   "repos": [
     {
+      "id": 1477269910,
+      "nodeId": "repo:tool-sommelier",
+      "name": "tool-sommelier",
+      "description": "Evaluates dev tools from Reels/GitHub links: deterministic-first health, hype and project-fit scoring, AI only where needed. CLI + async HTTP API (webhook & pol",
+      "html_url": "https://github.com/ApenasGabs/tool-sommelier",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "Dockerfile"
+      ],
+      "techs": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "Vitest",
+        "SQLite",
+        "Docker"
+      ],
+      "concepts": [
+        "Agentes IA & LLM",
+        "Automação & Bots"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": false,
+      "updated_at": "2026-11-30T11:33:36Z"
+    },
+    {
+      "id": 1475660662,
+      "nodeId": "repo:links",
+      "name": "links",
+      "description": "Linktree / Link-in-bio oficial — links.apenasgabs.dev",
+      "html_url": "https://github.com/ApenasGabs/links",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "HTML",
+        "JavaScript",
+        "CSS"
+      ],
+      "techs": [
+        "TypeScript",
+        "HTML",
+        "JavaScript",
+        "React",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "concepts": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": false,
+      "updated_at": "2026-11-30T00:32:03Z"
+    },
+    {
       "id": 1475036565,
       "nodeId": "repo:hand-gesture-lab",
       "name": "hand-gesture-lab",
@@ -6350,9 +6537,9 @@
         "TypeScript",
         "Shell",
         "JavaScript",
-        "Dockerfile",
+        "HTML",
         "CSS",
-        "HTML"
+        "Dockerfile"
       ],
       "techs": [
         "TypeScript",
@@ -6473,8 +6660,8 @@
         "Shell",
         "CSS",
         "HTML",
-        "Python",
-        "Dockerfile"
+        "Dockerfile",
+        "Python"
       ],
       "techs": [
         "TypeScript",
@@ -6533,7 +6720,7 @@
         "Compras & Estoque"
       ],
       "stargazers_count": 0,
-      "forks_count": 0,
+      "forks_count": 1,
       "fork": false,
       "flagship": true,
       "updated_at": "2026-11-10T22:26:04Z"
