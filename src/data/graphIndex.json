@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:28:48.950Z",
+  "generatedAt": "2026-12-03T06:28:44.878Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -17,12 +17,12 @@
     "repoNodes": 137,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 654
+    "totalEdges": 653
   },
   "nodes": [
     {
       "id": "repo:tool-sommelier",
-      "degree": 10,
+      "degree": 9,
       "type": "repo",
       "label": "tool-sommelier",
       "description": "Evaluates dev tools from Reels/GitHub links: deterministic-first health, hype and project-fit scoring, AI only where needed. CLI + async HTTP API (webhook & pol",
@@ -82,14 +82,6 @@
       "subtype": "framework",
       "label": "Vitest",
       "color": "#facc15"
-    },
-    {
-      "id": "tech:SQLite",
-      "degree": 5,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "SQLite",
-      "color": "#60a5fa"
     },
     {
       "id": "tech:Docker",
@@ -225,6 +217,14 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:SQLite",
+      "degree": 4,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "SQLite",
+      "color": "#60a5fa"
     },
     {
       "id": "concept:Jogos & Mídia",
@@ -2508,12 +2508,6 @@
       "source": "repo:tool-sommelier",
       "target": "tech:Vitest",
       "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:tool-sommelier",
-      "target": "tech:SQLite",
-      "weight": 0.6,
       "kind": "tech"
     },
     {
@@ -6419,7 +6413,6 @@
         "Node.js",
         "Express",
         "Vitest",
-        "SQLite",
         "Docker"
       ],
       "concepts": [
