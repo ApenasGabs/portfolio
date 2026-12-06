@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:18:51.677Z",
+  "generatedAt": "2026-12-06T15:21:38.341Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -17,7 +17,7 @@
     "repoNodes": 137,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 653
+    "totalEdges": 654
   },
   "nodes": [
     {
@@ -235,7 +235,7 @@
     },
     {
       "id": "repo:smart-scale-pwa",
-      "degree": 8,
+      "degree": 9,
       "type": "repo",
       "label": "smart-scale-pwa",
       "description": "Progressive Web App (PWA) para balanças inteligentes Bluetooth (OKOK / Chipsea) com Web Bluetooth e bioimpedância",
@@ -247,6 +247,14 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:Java",
+      "degree": 12,
+      "type": "tech",
+      "subtype": "language",
+      "label": "Java",
+      "color": "#f97316"
     },
     {
       "id": "repo:SimpleCrawl",
@@ -1253,14 +1261,6 @@
       "primaryLanguage": "Java",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:Java",
-      "degree": 11,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Java",
-      "color": "#f97316"
     },
     {
       "id": "repo:cross-origin-isolation-test",
@@ -2723,6 +2723,12 @@
     {
       "source": "repo:smart-scale-pwa",
       "target": "tech:JavaScript",
+      "weight": 0.75,
+      "kind": "language"
+    },
+    {
+      "source": "repo:smart-scale-pwa",
+      "target": "tech:Java",
       "weight": 0.75,
       "kind": "language"
     },
@@ -6563,12 +6569,14 @@
       "languages": [
         "TypeScript",
         "JavaScript",
+        "Java",
         "HTML",
         "CSS"
       ],
       "techs": [
         "TypeScript",
         "JavaScript",
+        "Java",
         "React",
         "Vite",
         "Tailwind CSS",
