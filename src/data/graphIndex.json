@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:00:42.632Z",
+  "generatedAt": "2026-12-15T00:49:33.406Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -17,9 +17,101 @@
     "repoNodes": 137,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 654
+    "totalEdges": 655
   },
   "nodes": [
+    {
+      "id": "repo:agent-standards",
+      "degree": 10,
+      "type": "repo",
+      "label": "agent-standards",
+      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
+      "url": "https://github.com/ApenasGabs/agent-standards",
+      "homepage": "https://skillsmp.com/creators/apenasgabs#repo-agent-standards",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-14T20:41:42Z",
+      "primaryLanguage": "JavaScript",
+      "flagship": true,
+      "color": "#f8fafc"
+    },
+    {
+      "id": "tech:JavaScript",
+      "degree": 79,
+      "type": "tech",
+      "subtype": "language",
+      "label": "JavaScript",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "tech:React",
+      "degree": 47,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "React",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "tech:Next.js",
+      "degree": 7,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Next.js",
+      "color": "#e2e8f0"
+    },
+    {
+      "id": "tech:Vite",
+      "degree": 35,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Vite",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "tech:Tailwind CSS",
+      "degree": 24,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Tailwind CSS",
+      "color": "#2dd4bf"
+    },
+    {
+      "id": "tech:Node.js",
+      "degree": 68,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Node.js",
+      "color": "#4ade80"
+    },
+    {
+      "id": "tech:Playwright",
+      "degree": 14,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Playwright",
+      "color": "#34d399"
+    },
+    {
+      "id": "concept:Agentes IA & LLM",
+      "degree": 5,
+      "type": "concept",
+      "label": "Agentes IA & LLM",
+      "color": "#c084fc"
+    },
+    {
+      "id": "concept:Crawler & Scraping",
+      "degree": 14,
+      "type": "concept",
+      "label": "Crawler & Scraping",
+      "color": "#fb923c"
+    },
+    {
+      "id": "concept:Automação & Bots",
+      "degree": 25,
+      "type": "concept",
+      "label": "Automação & Bots",
+      "color": "#f97316"
+    },
     {
       "id": "repo:tool-sommelier",
       "degree": 9,
@@ -42,30 +134,6 @@
       "subtype": "language",
       "label": "TypeScript",
       "color": "#38bdf8"
-    },
-    {
-      "id": "tech:React",
-      "degree": 47,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "React",
-      "color": "#38bdf8"
-    },
-    {
-      "id": "tech:Vite",
-      "degree": 35,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Vite",
-      "color": "#a78bfa"
-    },
-    {
-      "id": "tech:Node.js",
-      "degree": 68,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Node.js",
-      "color": "#4ade80"
     },
     {
       "id": "tech:Express",
@@ -92,20 +160,6 @@
       "color": "#0ea5e9"
     },
     {
-      "id": "concept:Agentes IA & LLM",
-      "degree": 5,
-      "type": "concept",
-      "label": "Agentes IA & LLM",
-      "color": "#c084fc"
-    },
-    {
-      "id": "concept:Automação & Bots",
-      "degree": 25,
-      "type": "concept",
-      "label": "Automação & Bots",
-      "color": "#f97316"
-    },
-    {
       "id": "repo:links",
       "degree": 6,
       "type": "repo",
@@ -129,22 +183,6 @@
       "color": "#f43f5e"
     },
     {
-      "id": "tech:JavaScript",
-      "degree": 79,
-      "type": "tech",
-      "subtype": "language",
-      "label": "JavaScript",
-      "color": "#fbbf24"
-    },
-    {
-      "id": "tech:Tailwind CSS",
-      "degree": 24,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Tailwind CSS",
-      "color": "#2dd4bf"
-    },
-    {
       "id": "repo:hand-gesture-lab",
       "degree": 9,
       "type": "repo",
@@ -158,14 +196,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:Playwright",
-      "degree": 14,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Playwright",
-      "color": "#34d399"
     },
     {
       "id": "concept:SDK & Design System",
@@ -198,14 +228,14 @@
     },
     {
       "id": "concept:PWA & Mobile",
-      "degree": 10,
+      "degree": 11,
       "type": "concept",
       "label": "PWA & Mobile",
       "color": "#f472b6"
     },
     {
       "id": "repo:jkbox-studio",
-      "degree": 8,
+      "degree": 9,
       "type": "repo",
       "label": "jkbox-studio",
       "description": "Modern open-source Docker jukebox with YouTube + Spotify integration, automatic local audio cache, and shared Spotify playlist sync.",
@@ -270,13 +300,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "concept:Crawler & Scraping",
-      "degree": 14,
-      "type": "concept",
-      "label": "Crawler & Scraping",
-      "color": "#fb923c"
     },
     {
       "id": "repo:kraken-cleanroom",
@@ -375,29 +398,6 @@
       "type": "concept",
       "label": "Compras & Estoque",
       "color": "#4ade80"
-    },
-    {
-      "id": "repo:agent-standards",
-      "degree": 10,
-      "type": "repo",
-      "label": "agent-standards",
-      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
-      "url": "https://github.com/ApenasGabs/agent-standards",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-05T11:01:48Z",
-      "primaryLanguage": "JavaScript",
-      "flagship": true,
-      "color": "#f8fafc"
-    },
-    {
-      "id": "tech:Next.js",
-      "degree": 7,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Next.js",
-      "color": "#e2e8f0"
     },
     {
       "id": "repo:JobsFinder",
@@ -2475,6 +2475,66 @@
   ],
   "edges": [
     {
+      "source": "repo:agent-standards",
+      "target": "tech:JavaScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "tech:React",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "tech:Next.js",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "tech:Vite",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "tech:Tailwind CSS",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "tech:Node.js",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "tech:Playwright",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "concept:Agentes IA & LLM",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "concept:Crawler & Scraping",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "concept:Automação & Bots",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
       "source": "repo:tool-sommelier",
       "target": "tech:TypeScript",
       "weight": 1,
@@ -2705,6 +2765,12 @@
     {
       "source": "repo:jkbox-studio",
       "target": "concept:Automação & Bots",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:jkbox-studio",
+      "target": "concept:PWA & Mobile",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -2987,66 +3053,6 @@
     {
       "source": "repo:meuestoque",
       "target": "concept:Compras & Estoque",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "tech:JavaScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "tech:React",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "tech:Next.js",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "tech:Vite",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "tech:Tailwind CSS",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "tech:Node.js",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "tech:Playwright",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "concept:Agentes IA & LLM",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "concept:Crawler & Scraping",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:agent-standards",
-      "target": "concept:Automação & Bots",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -6401,6 +6407,37 @@
   ],
   "repos": [
     {
+      "id": 1446881486,
+      "nodeId": "repo:agent-standards",
+      "name": "agent-standards",
+      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
+      "html_url": "https://github.com/ApenasGabs/agent-standards",
+      "homepage": "https://skillsmp.com/creators/apenasgabs#repo-agent-standards",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "techs": [
+        "JavaScript",
+        "React",
+        "Next.js",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Playwright"
+      ],
+      "concepts": [
+        "Agentes IA & LLM",
+        "Crawler & Scraping",
+        "Automação & Bots"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": true,
+      "updated_at": "2026-12-14T20:41:42Z"
+    },
+    {
       "id": 1477269910,
       "nodeId": "repo:tool-sommelier",
       "name": "tool-sommelier",
@@ -6550,6 +6587,7 @@
       ],
       "concepts": [
         "Automação & Bots",
+        "PWA & Mobile",
         "Jogos & Mídia"
       ],
       "stargazers_count": 0,
@@ -6725,37 +6763,6 @@
       "fork": false,
       "flagship": true,
       "updated_at": "2026-11-10T22:26:04Z"
-    },
-    {
-      "id": 1446881486,
-      "nodeId": "repo:agent-standards",
-      "name": "agent-standards",
-      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
-      "html_url": "https://github.com/ApenasGabs/agent-standards",
-      "homepage": null,
-      "language": "JavaScript",
-      "languages": [
-        "JavaScript"
-      ],
-      "techs": [
-        "JavaScript",
-        "React",
-        "Next.js",
-        "Vite",
-        "Tailwind CSS",
-        "Node.js",
-        "Playwright"
-      ],
-      "concepts": [
-        "Agentes IA & LLM",
-        "Crawler & Scraping",
-        "Automação & Bots"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": true,
-      "updated_at": "2026-11-05T11:01:48Z"
     },
     {
       "id": 705021535,
