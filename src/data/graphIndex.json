@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:07:23.513Z",
+  "generatedAt": "2026-12-19T11:36:38.652Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -17,23 +17,31 @@
     "repoNodes": 137,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 655
+    "totalEdges": 658
   },
   "nodes": [
     {
-      "id": "repo:agent-standards",
-      "degree": 10,
+      "id": "repo:devpedia",
+      "degree": 9,
       "type": "repo",
-      "label": "agent-standards",
-      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
-      "url": "https://github.com/ApenasGabs/agent-standards",
-      "homepage": "https://skillsmp.com/creators/apenasgabs#repo-agent-standards",
-      "stars": 0,
+      "label": "devpedia",
+      "description": "Projeto criado no intuito de criar uma enciclopedia de ferramentas para nosso uso do dia a dia",
+      "url": "https://github.com/ApenasGabs/devpedia",
+      "homepage": "https://devpedia-pi.vercel.app",
+      "stars": 21,
       "forks": 0,
-      "updatedAt": "2026-12-14T20:41:42Z",
-      "primaryLanguage": "JavaScript",
-      "flagship": true,
-      "color": "#f8fafc"
+      "updatedAt": "2026-12-18T13:51:39Z",
+      "primaryLanguage": "TypeScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:TypeScript",
+      "degree": 51,
+      "type": "tech",
+      "subtype": "language",
+      "label": "TypeScript",
+      "color": "#38bdf8"
     },
     {
       "id": "tech:JavaScript",
@@ -52,14 +60,6 @@
       "color": "#38bdf8"
     },
     {
-      "id": "tech:Next.js",
-      "degree": 7,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Next.js",
-      "color": "#e2e8f0"
-    },
-    {
       "id": "tech:Vite",
       "degree": 35,
       "type": "tech",
@@ -69,19 +69,88 @@
     },
     {
       "id": "tech:Tailwind CSS",
-      "degree": 24,
+      "degree": 25,
       "type": "tech",
       "subtype": "framework",
       "label": "Tailwind CSS",
       "color": "#2dd4bf"
     },
     {
+      "id": "tech:Vitest",
+      "degree": 16,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Vitest",
+      "color": "#facc15"
+    },
+    {
+      "id": "tech:GraphQL",
+      "degree": 3,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "GraphQL",
+      "color": "#e879f9"
+    },
+    {
+      "id": "concept:Automação & Bots",
+      "degree": 25,
+      "type": "concept",
+      "label": "Automação & Bots",
+      "color": "#f97316"
+    },
+    {
+      "id": "concept:SDK & Design System",
+      "degree": 21,
+      "type": "concept",
+      "label": "SDK & Design System",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "repo:agent-standards",
+      "degree": 12,
+      "type": "repo",
+      "label": "agent-standards",
+      "description": "Universal Agent Standards Engine — Discover, generate, and enforce custom coding & architecture standards across Antigravity (AGY), Claude Code, Cursor, and Git",
+      "url": "https://github.com/ApenasGabs/agent-standards",
+      "homepage": "https://skillsmp.com/creators/apenasgabs#repo-agent-standards",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-14T20:41:42Z",
+      "primaryLanguage": "JavaScript",
+      "flagship": true,
+      "color": "#f8fafc"
+    },
+    {
+      "id": "tech:Next.js",
+      "degree": 7,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Next.js",
+      "color": "#e2e8f0"
+    },
+    {
+      "id": "tech:Three.js",
+      "degree": 5,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Three.js",
+      "color": "#f472b6"
+    },
+    {
       "id": "tech:Node.js",
-      "degree": 68,
+      "degree": 67,
       "type": "tech",
       "subtype": "framework",
       "label": "Node.js",
       "color": "#4ade80"
+    },
+    {
+      "id": "tech:Spring Boot",
+      "degree": 7,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Spring Boot",
+      "color": "#22c55e"
     },
     {
       "id": "tech:Playwright",
@@ -106,11 +175,11 @@
       "color": "#fb923c"
     },
     {
-      "id": "concept:Automação & Bots",
-      "degree": 25,
+      "id": "concept:Jogos & Mídia",
+      "degree": 6,
       "type": "concept",
-      "label": "Automação & Bots",
-      "color": "#f97316"
+      "label": "Jogos & Mídia",
+      "color": "#a78bfa"
     },
     {
       "id": "repo:tool-sommelier",
@@ -128,28 +197,12 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "tech:TypeScript",
-      "degree": 51,
-      "type": "tech",
-      "subtype": "language",
-      "label": "TypeScript",
-      "color": "#38bdf8"
-    },
-    {
       "id": "tech:Express",
       "degree": 26,
       "type": "tech",
       "subtype": "framework",
       "label": "Express",
       "color": "#94a3b8"
-    },
-    {
-      "id": "tech:Vitest",
-      "degree": 15,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Vitest",
-      "color": "#facc15"
     },
     {
       "id": "tech:Docker",
@@ -176,7 +229,7 @@
     },
     {
       "id": "tech:HTML",
-      "degree": 31,
+      "degree": 30,
       "type": "tech",
       "subtype": "language",
       "label": "HTML",
@@ -196,13 +249,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "concept:SDK & Design System",
-      "degree": 21,
-      "type": "concept",
-      "label": "SDK & Design System",
-      "color": "#fbbf24"
     },
     {
       "id": "repo:racha-ai",
@@ -255,13 +301,6 @@
       "subtype": "framework",
       "label": "SQLite",
       "color": "#60a5fa"
-    },
-    {
-      "id": "concept:Jogos & Mídia",
-      "degree": 5,
-      "type": "concept",
-      "label": "Jogos & Mídia",
-      "color": "#a78bfa"
     },
     {
       "id": "repo:smart-scale-pwa",
@@ -598,7 +637,7 @@
     },
     {
       "id": "tech:CSS",
-      "degree": 35,
+      "degree": 34,
       "type": "tech",
       "subtype": "language",
       "label": "CSS",
@@ -657,14 +696,6 @@
       "subtype": "language",
       "label": "C",
       "color": "#64748b"
-    },
-    {
-      "id": "tech:Three.js",
-      "degree": 4,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Three.js",
-      "color": "#f472b6"
     },
     {
       "id": "repo:G_aMapper",
@@ -743,43 +774,12 @@
       "color": "#f43f5e"
     },
     {
-      "id": "tech:Spring Boot",
-      "degree": 6,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Spring Boot",
-      "color": "#22c55e"
-    },
-    {
-      "id": "tech:GraphQL",
-      "degree": 2,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "GraphQL",
-      "color": "#e879f9"
-    },
-    {
       "id": "tech:Flask / FastAPI",
       "degree": 3,
       "type": "tech",
       "subtype": "framework",
       "label": "Flask / FastAPI",
       "color": "#2dd4bf"
-    },
-    {
-      "id": "repo:devpedia",
-      "degree": 8,
-      "type": "repo",
-      "label": "devpedia",
-      "description": "Projeto criado no intuito de criar uma enciclopedia de ferramentas para nosso uso do dia a dia",
-      "url": "https://github.com/ApenasGabs/devpedia",
-      "homepage": "https://devpedia-pi.vercel.app",
-      "stars": 21,
-      "forks": 0,
-      "updatedAt": "2026-04-15T00:09:17Z",
-      "primaryLanguage": "CSS",
-      "flagship": false,
-      "color": "#cbd5e1"
     },
     {
       "id": "repo:queroDados",
@@ -2475,6 +2475,60 @@
   ],
   "edges": [
     {
+      "source": "repo:devpedia",
+      "target": "tech:TypeScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "tech:JavaScript",
+      "weight": 0.75,
+      "kind": "language"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "tech:React",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "tech:Vite",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "tech:Tailwind CSS",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "tech:Vitest",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "tech:GraphQL",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "concept:Automação & Bots",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:devpedia",
+      "target": "concept:SDK & Design System",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
       "source": "repo:agent-standards",
       "target": "tech:JavaScript",
       "weight": 1,
@@ -2506,7 +2560,19 @@
     },
     {
       "source": "repo:agent-standards",
+      "target": "tech:Three.js",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
       "target": "tech:Node.js",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:agent-standards",
+      "target": "tech:Spring Boot",
       "weight": 0.6,
       "kind": "tech"
     },
@@ -2530,7 +2596,7 @@
     },
     {
       "source": "repo:agent-standards",
-      "target": "concept:Automação & Bots",
+      "target": "concept:Jogos & Mídia",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -3911,54 +3977,6 @@
     {
       "source": "repo:portfolio",
       "target": "concept:Jogos & Mídia",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "tech:CSS",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "tech:TypeScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "tech:HTML",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "tech:Vite",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "tech:Node.js",
-      "weight": 0.6,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:devpedia",
-      "target": "concept:SDK & Design System",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -6407,6 +6425,39 @@
   ],
   "repos": [
     {
+      "id": 776092925,
+      "nodeId": "repo:devpedia",
+      "name": "devpedia",
+      "description": "Projeto criado no intuito de criar uma enciclopedia de ferramentas para nosso uso do dia a dia",
+      "html_url": "https://github.com/ApenasGabs/devpedia",
+      "homepage": "https://devpedia-pi.vercel.app",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "techs": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Vitest",
+        "GraphQL"
+      ],
+      "concepts": [
+        "Automação & Bots",
+        "SDK & Design System"
+      ],
+      "stargazers_count": 21,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": false,
+      "updated_at": "2026-12-18T13:51:39Z"
+    },
+    {
       "id": 1446881486,
       "nodeId": "repo:agent-standards",
       "name": "agent-standards",
@@ -6423,13 +6474,15 @@
         "Next.js",
         "Vite",
         "Tailwind CSS",
+        "Three.js",
         "Node.js",
+        "Spring Boot",
         "Playwright"
       ],
       "concepts": [
         "Agentes IA & LLM",
         "Crawler & Scraping",
-        "Automação & Bots"
+        "Jogos & Mídia"
       ],
       "stargazers_count": 0,
       "forks_count": 0,
@@ -7287,38 +7340,6 @@
       "fork": false,
       "flagship": true,
       "updated_at": "2026-05-14T00:56:02Z"
-    },
-    {
-      "id": 776092925,
-      "nodeId": "repo:devpedia",
-      "name": "devpedia",
-      "description": "Projeto criado no intuito de criar uma enciclopedia de ferramentas para nosso uso do dia a dia",
-      "html_url": "https://github.com/ApenasGabs/devpedia",
-      "homepage": "https://devpedia-pi.vercel.app",
-      "language": "CSS",
-      "languages": [
-        "CSS",
-        "TypeScript",
-        "JavaScript",
-        "HTML"
-      ],
-      "techs": [
-        "CSS",
-        "TypeScript",
-        "JavaScript",
-        "HTML",
-        "React",
-        "Vite",
-        "Node.js"
-      ],
-      "concepts": [
-        "SDK & Design System"
-      ],
-      "stargazers_count": 21,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2026-04-15T00:09:17Z"
     },
     {
       "id": 853553884,
