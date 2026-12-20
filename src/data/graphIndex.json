@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:36:38.652Z",
+  "generatedAt": "2026-12-20T11:44:31.789Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -6660,9 +6660,9 @@
       "languages": [
         "TypeScript",
         "JavaScript",
+        "CSS",
         "Java",
-        "HTML",
-        "CSS"
+        "HTML"
       ],
       "techs": [
         "TypeScript",
