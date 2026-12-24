@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:15:05.102Z",
+  "generatedAt": "2026-12-24T13:24:31.456Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -8,18 +8,81 @@
     "location": "Campinas-SP, Brazil",
     "blog": "apenasgabs.dev",
     "html_url": "https://github.com/ApenasGabs",
-    "public_repos": 196,
+    "public_repos": 197,
     "followers": 114,
     "following": 73
   },
   "stats": {
-    "totalNodes": 188,
-    "repoNodes": 137,
+    "totalNodes": 189,
+    "repoNodes": 138,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 658
+    "totalEdges": 664
   },
   "nodes": [
+    {
+      "id": "repo:figcraft-hub",
+      "degree": 6,
+      "type": "repo",
+      "label": "figcraft-hub",
+      "description": "Self-hosted team workspace hub (auth, teams, projects & RBAC) for FigCraft Web & figcraft-server",
+      "url": "https://github.com/ApenasGabs/figcraft-hub",
+      "homepage": "",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-23T23:15:06Z",
+      "primaryLanguage": "TypeScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:TypeScript",
+      "degree": 52,
+      "type": "tech",
+      "subtype": "language",
+      "label": "TypeScript",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "tech:React",
+      "degree": 48,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "React",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "tech:Node.js",
+      "degree": 68,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Node.js",
+      "color": "#4ade80"
+    },
+    {
+      "id": "tech:Hono",
+      "degree": 2,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Hono",
+      "color": "#fb923c"
+    },
+    {
+      "id": "tech:SQLite",
+      "degree": 5,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "SQLite",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "tech:Docker",
+      "degree": 16,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Docker",
+      "color": "#0ea5e9"
+    },
     {
       "id": "repo:devpedia",
       "degree": 9,
@@ -36,28 +99,12 @@
       "color": "#cbd5e1"
     },
     {
-      "id": "tech:TypeScript",
-      "degree": 51,
-      "type": "tech",
-      "subtype": "language",
-      "label": "TypeScript",
-      "color": "#38bdf8"
-    },
-    {
       "id": "tech:JavaScript",
       "degree": 79,
       "type": "tech",
       "subtype": "language",
       "label": "JavaScript",
       "color": "#fbbf24"
-    },
-    {
-      "id": "tech:React",
-      "degree": 47,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "React",
-      "color": "#38bdf8"
     },
     {
       "id": "tech:Vite",
@@ -137,14 +184,6 @@
       "color": "#f472b6"
     },
     {
-      "id": "tech:Node.js",
-      "degree": 67,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Node.js",
-      "color": "#4ade80"
-    },
-    {
       "id": "tech:Spring Boot",
       "degree": 7,
       "type": "tech",
@@ -203,14 +242,6 @@
       "subtype": "framework",
       "label": "Express",
       "color": "#94a3b8"
-    },
-    {
-      "id": "tech:Docker",
-      "degree": 15,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Docker",
-      "color": "#0ea5e9"
     },
     {
       "id": "repo:links",
@@ -293,14 +324,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:SQLite",
-      "degree": 4,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "SQLite",
-      "color": "#60a5fa"
     },
     {
       "id": "repo:smart-scale-pwa",
@@ -489,14 +512,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": true,
       "color": "#f8fafc"
-    },
-    {
-      "id": "tech:Hono",
-      "degree": 1,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Hono",
-      "color": "#fb923c"
     },
     {
       "id": "tech:Drizzle ORM",
@@ -2474,6 +2489,42 @@
     }
   ],
   "edges": [
+    {
+      "source": "repo:figcraft-hub",
+      "target": "tech:TypeScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:figcraft-hub",
+      "target": "tech:React",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:figcraft-hub",
+      "target": "tech:Node.js",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:figcraft-hub",
+      "target": "tech:Hono",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:figcraft-hub",
+      "target": "tech:SQLite",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:figcraft-hub",
+      "target": "tech:Docker",
+      "weight": 0.85,
+      "kind": "tech"
+    },
     {
       "source": "repo:devpedia",
       "target": "tech:TypeScript",
@@ -6424,6 +6475,36 @@
     }
   ],
   "repos": [
+    {
+      "id": 1509332683,
+      "nodeId": "repo:figcraft-hub",
+      "name": "figcraft-hub",
+      "description": "Self-hosted team workspace hub (auth, teams, projects & RBAC) for FigCraft Web & figcraft-server",
+      "html_url": "https://github.com/ApenasGabs/figcraft-hub",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "Dockerfile",
+        "Shell",
+        "HTML",
+        "CSS"
+      ],
+      "techs": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Hono",
+        "SQLite",
+        "Docker"
+      ],
+      "concepts": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": false,
+      "updated_at": "2026-12-23T23:15:06Z"
+    },
     {
       "id": 776092925,
       "nodeId": "repo:devpedia",
