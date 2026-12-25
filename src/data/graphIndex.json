@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:24:31.456Z",
+  "generatedAt": "2026-12-25T13:12:35.192Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -8,8 +8,8 @@
     "location": "Campinas-SP, Brazil",
     "blog": "apenasgabs.dev",
     "html_url": "https://github.com/ApenasGabs",
-    "public_repos": 197,
-    "followers": 114,
+    "public_repos": 198,
+    "followers": 115,
     "following": 73
   },
   "stats": {
@@ -17,7 +17,7 @@
     "repoNodes": 138,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 664
+    "totalEdges": 665
   },
   "nodes": [
     {
@@ -147,7 +147,7 @@
     },
     {
       "id": "concept:SDK & Design System",
-      "degree": 21,
+      "degree": 20,
       "type": "concept",
       "label": "SDK & Design System",
       "color": "#fbbf24"
@@ -298,7 +298,7 @@
     },
     {
       "id": "concept:Finanças & Preços",
-      "degree": 11,
+      "degree": 12,
       "type": "concept",
       "label": "Finanças & Preços",
       "color": "#34d399"
@@ -410,7 +410,7 @@
     },
     {
       "id": "concept:Observabilidade & SRE",
-      "degree": 8,
+      "degree": 9,
       "type": "concept",
       "label": "Observabilidade & SRE",
       "color": "#f43f5e"
@@ -485,10 +485,10 @@
     },
     {
       "id": "repo:querovagas",
-      "degree": 15,
+      "degree": 16,
       "type": "repo",
       "label": "querovagas",
-      "description": "🚀 Apenas Template - React + TypeScript + Vite + Tailwind CSS + daisyUI",
+      "description": "Agregador de vagas de tecnologia no Brasil. Um crawler coleta vagas direto das páginas de carreira das empresas (Gupy, Greenhouse, Lever, Workday, Ashby e outra",
       "url": "https://github.com/ApenasGabs/querovagas",
       "homepage": "https://vagasquentinhas.vercel.app",
       "stars": 0,
@@ -3337,7 +3337,13 @@
     },
     {
       "source": "repo:querovagas",
-      "target": "concept:SDK & Design System",
+      "target": "concept:Finanças & Preços",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:querovagas",
+      "target": "concept:Observabilidade & SRE",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -6943,7 +6949,7 @@
       "id": 799380908,
       "nodeId": "repo:querovagas",
       "name": "querovagas",
-      "description": "🚀 Apenas Template - React + TypeScript + Vite + Tailwind CSS + daisyUI",
+      "description": "Agregador de vagas de tecnologia no Brasil. Um crawler coleta vagas direto das páginas de carreira das empresas (Gupy, Greenhouse, Lever, Workday, Ashby e outra",
       "html_url": "https://github.com/ApenasGabs/querovagas",
       "homepage": "https://vagasquentinhas.vercel.app",
       "language": "TypeScript",
@@ -6971,7 +6977,8 @@
         "Crawler & Scraping",
         "Automação & Bots",
         "Vagas & Carreira",
-        "SDK & Design System"
+        "Finanças & Preços",
+        "Observabilidade & SRE"
       ],
       "stargazers_count": 0,
       "forks_count": 0,
