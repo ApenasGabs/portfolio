@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:35:01.954Z",
+  "generatedAt": "2026-12-27T12:47:03.032Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -8,29 +8,29 @@
     "location": "Campinas-SP, Brazil",
     "blog": "apenasgabs.dev",
     "html_url": "https://github.com/ApenasGabs",
-    "public_repos": 198,
+    "public_repos": 199,
     "followers": 115,
     "following": 73
   },
   "stats": {
-    "totalNodes": 189,
-    "repoNodes": 138,
+    "totalNodes": 190,
+    "repoNodes": 139,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 665
+    "totalEdges": 670
   },
   "nodes": [
     {
-      "id": "repo:figcraft-hub",
-      "degree": 6,
+      "id": "repo:pesae",
+      "degree": 9,
       "type": "repo",
-      "label": "figcraft-hub",
-      "description": "Self-hosted team workspace hub (auth, teams, projects & RBAC) for FigCraft Web & figcraft-server",
-      "url": "https://github.com/ApenasGabs/figcraft-hub",
+      "label": "pesae",
+      "description": "Progressive Web App (PWA) para balanças inteligentes Bluetooth (OKOK / Chipsea) com Web Bluetooth e bioimpedância",
+      "url": "https://github.com/ApenasGabs/pesae",
       "homepage": "",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-23T23:15:06Z",
+      "updatedAt": "2026-12-27T02:25:05Z",
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
@@ -44,67 +44,28 @@
       "color": "#38bdf8"
     },
     {
+      "id": "tech:JavaScript",
+      "degree": 80,
+      "type": "tech",
+      "subtype": "language",
+      "label": "JavaScript",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "tech:Java",
+      "degree": 12,
+      "type": "tech",
+      "subtype": "language",
+      "label": "Java",
+      "color": "#f97316"
+    },
+    {
       "id": "tech:React",
       "degree": 48,
       "type": "tech",
       "subtype": "framework",
       "label": "React",
       "color": "#38bdf8"
-    },
-    {
-      "id": "tech:Node.js",
-      "degree": 68,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Node.js",
-      "color": "#4ade80"
-    },
-    {
-      "id": "tech:Hono",
-      "degree": 2,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Hono",
-      "color": "#fb923c"
-    },
-    {
-      "id": "tech:SQLite",
-      "degree": 5,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "SQLite",
-      "color": "#60a5fa"
-    },
-    {
-      "id": "tech:Docker",
-      "degree": 16,
-      "type": "tech",
-      "subtype": "framework",
-      "label": "Docker",
-      "color": "#0ea5e9"
-    },
-    {
-      "id": "repo:devpedia",
-      "degree": 9,
-      "type": "repo",
-      "label": "devpedia",
-      "description": "Projeto criado no intuito de criar uma enciclopedia de ferramentas para nosso uso do dia a dia",
-      "url": "https://github.com/ApenasGabs/devpedia",
-      "homepage": "https://devpedia-pi.vercel.app",
-      "stars": 21,
-      "forks": 0,
-      "updatedAt": "2026-12-18T13:51:39Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:JavaScript",
-      "degree": 79,
-      "type": "tech",
-      "subtype": "language",
-      "label": "JavaScript",
-      "color": "#fbbf24"
     },
     {
       "id": "tech:Vite",
@@ -131,26 +92,110 @@
       "color": "#facc15"
     },
     {
+      "id": "concept:Automação & Bots",
+      "degree": 26,
+      "type": "concept",
+      "label": "Automação & Bots",
+      "color": "#f97316"
+    },
+    {
+      "id": "concept:PWA & Mobile",
+      "degree": 12,
+      "type": "concept",
+      "label": "PWA & Mobile",
+      "color": "#f472b6"
+    },
+    {
+      "id": "repo:pipeline-templates",
+      "degree": 5,
+      "type": "repo",
+      "label": "pipeline-templates",
+      "description": "Hybrid library of versioned reusable GitHub Actions workflows and standalone starter templates (Semantic Release, Electron, Android Capacitor, Android Native, D",
+      "url": "https://github.com/ApenasGabs/pipeline-templates",
+      "homepage": "",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-26T17:06:20Z",
+      "primaryLanguage": "JavaScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:Docker",
+      "degree": 17,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Docker",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "concept:SDK & Design System",
+      "degree": 21,
+      "type": "concept",
+      "label": "SDK & Design System",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "repo:figcraft-hub",
+      "degree": 6,
+      "type": "repo",
+      "label": "figcraft-hub",
+      "description": "Self-hosted team workspace hub (auth, teams, projects & RBAC) for FigCraft Web & figcraft-server",
+      "url": "https://github.com/ApenasGabs/figcraft-hub",
+      "homepage": "",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-23T23:15:06Z",
+      "primaryLanguage": "TypeScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "tech:Node.js",
+      "degree": 68,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Node.js",
+      "color": "#4ade80"
+    },
+    {
+      "id": "tech:Hono",
+      "degree": 2,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "Hono",
+      "color": "#fb923c"
+    },
+    {
+      "id": "tech:SQLite",
+      "degree": 5,
+      "type": "tech",
+      "subtype": "framework",
+      "label": "SQLite",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "repo:devpedia",
+      "degree": 9,
+      "type": "repo",
+      "label": "devpedia",
+      "description": "Projeto criado no intuito de criar uma enciclopedia de ferramentas para nosso uso do dia a dia",
+      "url": "https://github.com/ApenasGabs/devpedia",
+      "homepage": "https://devpedia-pi.vercel.app",
+      "stars": 21,
+      "forks": 0,
+      "updatedAt": "2026-12-18T13:51:39Z",
+      "primaryLanguage": "TypeScript",
+      "flagship": false,
+      "color": "#cbd5e1"
+    },
+    {
       "id": "tech:GraphQL",
       "degree": 3,
       "type": "tech",
       "subtype": "framework",
       "label": "GraphQL",
       "color": "#e879f9"
-    },
-    {
-      "id": "concept:Automação & Bots",
-      "degree": 25,
-      "type": "concept",
-      "label": "Automação & Bots",
-      "color": "#f97316"
-    },
-    {
-      "id": "concept:SDK & Design System",
-      "degree": 20,
-      "type": "concept",
-      "label": "SDK & Design System",
-      "color": "#fbbf24"
     },
     {
       "id": "repo:agent-standards",
@@ -304,13 +349,6 @@
       "color": "#34d399"
     },
     {
-      "id": "concept:PWA & Mobile",
-      "degree": 11,
-      "type": "concept",
-      "label": "PWA & Mobile",
-      "color": "#f472b6"
-    },
-    {
       "id": "repo:jkbox-studio",
       "degree": 9,
       "type": "repo",
@@ -324,29 +362,6 @@
       "primaryLanguage": "TypeScript",
       "flagship": false,
       "color": "#cbd5e1"
-    },
-    {
-      "id": "repo:smart-scale-pwa",
-      "degree": 9,
-      "type": "repo",
-      "label": "smart-scale-pwa",
-      "description": "Progressive Web App (PWA) para balanças inteligentes Bluetooth (OKOK / Chipsea) com Web Bluetooth e bioimpedância",
-      "url": "https://github.com/ApenasGabs/smart-scale-pwa",
-      "homepage": "",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-13T00:44:35Z",
-      "primaryLanguage": "TypeScript",
-      "flagship": false,
-      "color": "#cbd5e1"
-    },
-    {
-      "id": "tech:Java",
-      "degree": 12,
-      "type": "tech",
-      "subtype": "language",
-      "label": "Java",
-      "color": "#f97316"
     },
     {
       "id": "repo:SimpleCrawl",
@@ -2490,6 +2505,90 @@
   ],
   "edges": [
     {
+      "source": "repo:pesae",
+      "target": "tech:TypeScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "tech:JavaScript",
+      "weight": 0.75,
+      "kind": "language"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "tech:Java",
+      "weight": 0.75,
+      "kind": "language"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "tech:React",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "tech:Vite",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "tech:Tailwind CSS",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "tech:Vitest",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "concept:Automação & Bots",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:pesae",
+      "target": "concept:PWA & Mobile",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:pipeline-templates",
+      "target": "tech:JavaScript",
+      "weight": 1,
+      "kind": "language"
+    },
+    {
+      "source": "repo:pipeline-templates",
+      "target": "tech:Docker",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:pipeline-templates",
+      "target": "concept:Automação & Bots",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:pipeline-templates",
+      "target": "concept:PWA & Mobile",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:pipeline-templates",
+      "target": "concept:SDK & Design System",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
       "source": "repo:figcraft-hub",
       "target": "tech:TypeScript",
       "weight": 1,
@@ -2894,60 +2993,6 @@
     {
       "source": "repo:jkbox-studio",
       "target": "concept:Jogos & Mídia",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "tech:TypeScript",
-      "weight": 1,
-      "kind": "language"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "tech:JavaScript",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "tech:Java",
-      "weight": 0.75,
-      "kind": "language"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "tech:React",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "tech:Vite",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "tech:Tailwind CSS",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "tech:Vitest",
-      "weight": 0.9,
-      "kind": "tech"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "concept:Automação & Bots",
-      "weight": 0.7,
-      "kind": "concept"
-    },
-    {
-      "source": "repo:smart-scale-pwa",
-      "target": "concept:PWA & Mobile",
       "weight": 0.7,
       "kind": "concept"
     },
@@ -6482,6 +6527,66 @@
   ],
   "repos": [
     {
+      "id": 1455981544,
+      "nodeId": "repo:pesae",
+      "name": "pesae",
+      "description": "Progressive Web App (PWA) para balanças inteligentes Bluetooth (OKOK / Chipsea) com Web Bluetooth e bioimpedância",
+      "html_url": "https://github.com/ApenasGabs/pesae",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Java"
+      ],
+      "techs": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Vitest"
+      ],
+      "concepts": [
+        "Automação & Bots",
+        "PWA & Mobile"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": false,
+      "updated_at": "2026-12-27T02:25:05Z"
+    },
+    {
+      "id": 1512764213,
+      "nodeId": "repo:pipeline-templates",
+      "name": "pipeline-templates",
+      "description": "Hybrid library of versioned reusable GitHub Actions workflows and standalone starter templates (Semantic Release, Electron, Android Capacitor, Android Native, D",
+      "html_url": "https://github.com/ApenasGabs/pipeline-templates",
+      "homepage": null,
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "techs": [
+        "JavaScript",
+        "Docker"
+      ],
+      "concepts": [
+        "Automação & Bots",
+        "PWA & Mobile",
+        "SDK & Design System"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "flagship": false,
+      "updated_at": "2026-12-26T17:06:20Z"
+    },
+    {
       "id": 1509332683,
       "nodeId": "repo:figcraft-hub",
       "name": "figcraft-hub",
@@ -6735,40 +6840,6 @@
       "fork": false,
       "flagship": false,
       "updated_at": "2026-11-22T02:58:55Z"
-    },
-    {
-      "id": 1455981544,
-      "nodeId": "repo:smart-scale-pwa",
-      "name": "smart-scale-pwa",
-      "description": "Progressive Web App (PWA) para balanças inteligentes Bluetooth (OKOK / Chipsea) com Web Bluetooth e bioimpedância",
-      "html_url": "https://github.com/ApenasGabs/smart-scale-pwa",
-      "homepage": null,
-      "language": "TypeScript",
-      "languages": [
-        "TypeScript",
-        "JavaScript",
-        "CSS",
-        "HTML",
-        "Java"
-      ],
-      "techs": [
-        "TypeScript",
-        "JavaScript",
-        "Java",
-        "React",
-        "Vite",
-        "Tailwind CSS",
-        "Vitest"
-      ],
-      "concepts": [
-        "Automação & Bots",
-        "PWA & Mobile"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "flagship": false,
-      "updated_at": "2026-11-13T00:44:35Z"
     },
     {
       "id": 383204714,
