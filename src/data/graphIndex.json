@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:45:42.285Z",
+  "generatedAt": "2026-12-29T14:40:37.650Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -17,7 +17,7 @@
     "repoNodes": 139,
     "techNodes": 40,
     "conceptNodes": 11,
-    "totalEdges": 670
+    "totalEdges": 679
   },
   "nodes": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "id": "tech:Vitest",
-      "degree": 16,
+      "degree": 18,
       "type": "tech",
       "subtype": "framework",
       "label": "Vitest",
@@ -93,7 +93,7 @@
     },
     {
       "id": "concept:Automação & Bots",
-      "degree": 26,
+      "degree": 27,
       "type": "concept",
       "label": "Automação & Bots",
       "color": "#f97316"
@@ -122,7 +122,7 @@
     },
     {
       "id": "tech:Docker",
-      "degree": 17,
+      "degree": 19,
       "type": "tech",
       "subtype": "framework",
       "label": "Docker",
@@ -160,7 +160,7 @@
     },
     {
       "id": "tech:Hono",
-      "degree": 2,
+      "degree": 3,
       "type": "tech",
       "subtype": "framework",
       "label": "Hono",
@@ -238,7 +238,7 @@
     },
     {
       "id": "tech:Playwright",
-      "degree": 14,
+      "degree": 15,
       "type": "tech",
       "subtype": "framework",
       "label": "Playwright",
@@ -253,7 +253,7 @@
     },
     {
       "id": "concept:Crawler & Scraping",
-      "degree": 14,
+      "degree": 15,
       "type": "concept",
       "label": "Crawler & Scraping",
       "color": "#fb923c"
@@ -282,7 +282,7 @@
     },
     {
       "id": "tech:Express",
-      "degree": 26,
+      "degree": 25,
       "type": "tech",
       "subtype": "framework",
       "label": "Express",
@@ -343,7 +343,7 @@
     },
     {
       "id": "concept:Finanças & Preços",
-      "degree": 12,
+      "degree": 13,
       "type": "concept",
       "label": "Finanças & Preços",
       "color": "#34d399"
@@ -418,7 +418,7 @@
     },
     {
       "id": "concept:Homelab & Self-Host",
-      "degree": 4,
+      "degree": 6,
       "type": "concept",
       "label": "Homelab & Self-Host",
       "color": "#38bdf8"
@@ -455,7 +455,7 @@
     },
     {
       "id": "tech:Supabase",
-      "degree": 4,
+      "degree": 3,
       "type": "tech",
       "subtype": "framework",
       "label": "Supabase",
@@ -515,7 +515,7 @@
     },
     {
       "id": "repo:querocomprar",
-      "degree": 16,
+      "degree": 17,
       "type": "repo",
       "label": "querocomprar",
       "description": "Sistema local autônomo de monitoramento de preços, wishlist com prioridades e histórico de oscilação",
@@ -813,10 +813,10 @@
     },
     {
       "id": "repo:queroDados",
-      "degree": 7,
+      "degree": 9,
       "type": "repo",
       "label": "queroDados",
-      "description": "Scraper de Imóveis - QueroDADOS",
+      "description": "Worker Docker de coleta de imóveis em Campinas/SP (Compra e Aluguel), priorizando anúncios mais recentes dentro da faixa de preço configurada, para alimentar o ",
       "url": "https://github.com/ApenasGabs/queroDados",
       "homepage": "",
       "stars": 2,
@@ -948,10 +948,10 @@
     },
     {
       "id": "repo:querocasa",
-      "degree": 7,
+      "degree": 13,
       "type": "repo",
       "label": "querocasa",
-      "description": "por hora voce consegue apenas usar as rotas api/ping e api/results , em breve terei mais novidades",
+      "description": "Agregador de imóveis em Campinas/SP (Compra e Aluguel), priorizando anúncios mais recentes dentro da faixa de preço configurada.",
       "url": "https://github.com/ApenasGabs/querocasa",
       "homepage": "https://querocasa.apenasgabs.dev",
       "stars": 1,
@@ -3472,6 +3472,12 @@
     },
     {
       "source": "repo:querocomprar",
+      "target": "concept:Automação & Bots",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:querocomprar",
       "target": "concept:Finanças & Preços",
       "weight": 0.7,
       "kind": "concept"
@@ -4096,15 +4102,27 @@
     },
     {
       "source": "repo:queroDados",
-      "target": "tech:Supabase",
+      "target": "tech:Playwright",
       "weight": 0.9,
       "kind": "tech"
     },
     {
       "source": "repo:queroDados",
-      "target": "tech:SQLite",
+      "target": "tech:Vitest",
       "weight": 0.9,
       "kind": "tech"
+    },
+    {
+      "source": "repo:queroDados",
+      "target": "tech:Docker",
+      "weight": 0.85,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:queroDados",
+      "target": "concept:Homelab & Self-Host",
+      "weight": 0.7,
+      "kind": "concept"
     },
     {
       "source": "repo:queroDados",
@@ -4486,9 +4504,45 @@
     },
     {
       "source": "repo:querocasa",
-      "target": "tech:Express",
+      "target": "tech:Hono",
       "weight": 0.9,
       "kind": "tech"
+    },
+    {
+      "source": "repo:querocasa",
+      "target": "tech:Vitest",
+      "weight": 0.9,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:querocasa",
+      "target": "tech:SQLite",
+      "weight": 0.6,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:querocasa",
+      "target": "tech:Docker",
+      "weight": 0.85,
+      "kind": "tech"
+    },
+    {
+      "source": "repo:querocasa",
+      "target": "concept:Homelab & Self-Host",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:querocasa",
+      "target": "concept:Crawler & Scraping",
+      "weight": 0.7,
+      "kind": "concept"
+    },
+    {
+      "source": "repo:querocasa",
+      "target": "concept:Finanças & Preços",
+      "weight": 0.7,
+      "kind": "concept"
     },
     {
       "source": "repo:livepix-react-sdk",
@@ -7087,6 +7141,7 @@
       "concepts": [
         "Homelab & Self-Host",
         "Crawler & Scraping",
+        "Automação & Bots",
         "Finanças & Preços",
         "Compras & Estoque",
         "Observabilidade & SRE"
@@ -7504,21 +7559,23 @@
       "id": 853553884,
       "nodeId": "repo:queroDados",
       "name": "queroDados",
-      "description": "Scraper de Imóveis - QueroDADOS",
+      "description": "Worker Docker de coleta de imóveis em Campinas/SP (Compra e Aluguel), priorizando anúncios mais recentes dentro da faixa de preço configurada, para alimentar o ",
       "html_url": "https://github.com/ApenasGabs/queroDados",
       "homepage": null,
       "language": "JavaScript",
       "languages": [
         "JavaScript",
-        "Shell"
+        "Dockerfile"
       ],
       "techs": [
         "JavaScript",
         "Node.js",
-        "Supabase",
-        "SQLite"
+        "Playwright",
+        "Vitest",
+        "Docker"
       ],
       "concepts": [
+        "Homelab & Self-Host",
         "Crawler & Scraping",
         "Automação & Bots",
         "Finanças & Preços"
@@ -7763,14 +7820,15 @@
       "id": 857125719,
       "nodeId": "repo:querocasa",
       "name": "querocasa",
-      "description": "por hora voce consegue apenas usar as rotas api/ping e api/results , em breve terei mais novidades",
+      "description": "Agregador de imóveis em Campinas/SP (Compra e Aluguel), priorizando anúncios mais recentes dentro da faixa de preço configurada.",
       "html_url": "https://github.com/ApenasGabs/querocasa",
       "homepage": "https://querocasa.apenasgabs.dev",
       "language": "TypeScript",
       "languages": [
         "TypeScript",
-        "JavaScript",
         "HTML",
+        "JavaScript",
+        "Dockerfile",
         "CSS"
       ],
       "techs": [
@@ -7780,9 +7838,16 @@
         "Vite",
         "Tailwind CSS",
         "Node.js",
-        "Express"
+        "Hono",
+        "Vitest",
+        "SQLite",
+        "Docker"
       ],
-      "concepts": [],
+      "concepts": [
+        "Homelab & Self-Host",
+        "Crawler & Scraping",
+        "Finanças & Preços"
+      ],
       "stargazers_count": 1,
       "forks_count": 1,
       "fork": false,
