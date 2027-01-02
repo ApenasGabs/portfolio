@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:38:23.540Z",
+  "generatedAt": "2027-01-02T13:10:26.908Z",
   "user": {
     "login": "ApenasGabs",
     "name": "Gabriel Rodrigues",
@@ -6592,8 +6592,8 @@
         "TypeScript",
         "JavaScript",
         "CSS",
-        "HTML",
-        "Java"
+        "Java",
+        "HTML"
       ],
       "techs": [
         "TypeScript",
@@ -7826,10 +7826,10 @@
       "language": "TypeScript",
       "languages": [
         "TypeScript",
-        "HTML",
+        "CSS",
         "JavaScript",
-        "Dockerfile",
-        "CSS"
+        "HTML",
+        "Dockerfile"
       ],
       "techs": [
         "TypeScript",
